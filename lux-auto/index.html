@@ -1,0 +1,3012 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#1d1f23">
+<title>М78 · Предложение для LUX AUTO</title><meta name="description" content="Магазин с кабинетами трёх площадок, упаковка профилей, ролики, партнёры, расходы">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';</script><style>
+:root{
+  --page:#0d0e10;
+  --d-top:#2a2d32; --d-bot:#16171a; --d-text:#eceef1; --d-muted:#a4a9b0; --d-soft:#c3c7cc;
+  --d-line:rgba(255,255,255,.12); --d-tile:#2c2f34; --d-tile-b:rgba(255,255,255,.13); --d-card:rgba(255,255,255,.035);
+  --l-top:#e9ebee; --l-bot:#cdd0d5; --l-text:#1a1c1f; --l-muted:#5f646c; --l-soft:#41454c;
+  --l-line:#bcc0c6; --l-card:#e7e9ec; --l-card-b:#cbcfd4; --l-tile:#f4f5f7; --l-tile-b:#cdd1d6;
+  --ok:#3f7d5c; --ok-d:#7fc3a0; --warn:#9a6a1f; --warn-d:#e0b46a;
+  --r-card:22px; --r-tile:15px;
+  --f:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:64px}
+body{background:var(--page);font-family:var(--f);font-weight:300;font-optical-sizing:auto;color:var(--l-text);
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;line-height:1.5;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  height:56px;padding:0 16px;background:rgba(20,21,24,.82);backdrop-filter:saturate(140%) blur(14px);-webkit-backdrop-filter:saturate(140%) blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.08);color:var(--d-text);max-width:640px;margin:0 auto}
+.topbar .brand{display:flex;align-items:center;gap:12px;min-width:0}
+.topbar .brand svg{height:17px;width:auto;fill:#e7e9ec}
+.topbar .brand span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--d-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar .tb-btns{display:flex;gap:8px;flex-shrink:0}
+.tb-btn{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);
+  font:400 12.5px/1 var(--f);letter-spacing:.08em;color:var(--d-text);background:transparent;cursor:pointer}
+.tb-btn.solid{background:#eceef1;color:#16171a;border-color:#eceef1}
+.tb-btn .ico{width:16px;height:16px}
+
+/* ---------- menu ---------- */
+.menu{position:fixed;inset:0;z-index:60;background:rgba(8,9,10,.6);opacity:0;pointer-events:none;transition:opacity .25s}
+.menu.open{opacity:1;pointer-events:auto}
+.menu-panel{position:absolute;left:0;right:0;top:0;max-width:640px;margin:0 auto;background:linear-gradient(180deg,var(--d-top),var(--d-bot));
+  color:var(--d-text);padding:18px 20px 26px;border-radius:0 0 26px 26px;transform:translateY(-16px);transition:transform .3s cubic-bezier(.2,.8,.2,1);
+  max-height:92vh;overflow:auto}
+.menu.open .menu-panel{transform:none}
+.menu-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.menu-head span{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--d-muted)}
+.menu a{display:flex;align-items:baseline;gap:14px;padding:13px 2px;border-top:1px solid var(--d-line);font-size:17px;font-weight:300}
+.menu a b{font-weight:400;font-size:12px;letter-spacing:.2em;color:var(--d-muted);min-width:26px}
+
+/* ---------- pages ---------- */
+.doc{max-width:640px;margin:0 auto}
+.pg{position:relative;padding:60px 24px 26px;overflow:hidden}
+.pg.dark{background:linear-gradient(180deg,var(--d-top) 0%,#1d1f23 55%,var(--d-bot) 100%);color:var(--d-text)}
+.pg.light{background:linear-gradient(180deg,var(--l-top) 0%,#dcdfe3 55%,var(--l-bot) 100%);color:var(--l-text)}
+@media (min-width:660px){
+  .doc{padding:18px 0 40px}
+  .pg{padding:72px 48px 30px;border-radius:30px;margin-bottom:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+}
+
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:12px;font-weight:400;letter-spacing:.32em;text-transform:uppercase;margin-bottom:16px}
+.eyebrow::before{content:"";width:30px;height:1px;background:currentColor;opacity:.6}
+.dark .eyebrow{color:var(--d-muted)} .light .eyebrow{color:var(--l-muted)}
+.eyebrow.plain::before{display:none}
+
+h1,h2{font-weight:300;text-transform:uppercase;letter-spacing:-.012em;line-height:1.04}
+h1{font-size:clamp(33px,9.2vw,52px)}
+h2{font-size:clamp(29px,8.2vw,46px)}
+h3{font-weight:400;font-size:20px;line-height:1.25;letter-spacing:-.005em}
+.lead{font-size:17.5px;line-height:1.58;margin-top:16px}
+.dark .lead{color:var(--d-soft)} .light .lead{color:var(--l-soft)}
+p.txt{font-size:16px;line-height:1.6;margin-top:12px}
+.dark p.txt{color:var(--d-soft)} .light p.txt{color:var(--l-soft)}
+.muted{opacity:.75}
+.label{font-size:12px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;margin:38px 0 14px}
+.dark .label{color:var(--d-muted)} .light .label{color:var(--l-muted)}
+
+/* cover */
+.cover{padding-top:46px}
+.cover .mark{width:min(78%,430px);height:auto;fill:#e8eaed;margin:30px 0 26px}
+.cover .rule{width:110px;height:1px;background:rgba(255,255,255,.35);margin:0 0 28px}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.meta div{border-top:1px solid var(--d-line);padding-top:12px}
+.meta small{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--d-muted);margin-bottom:6px}
+.meta b{font-weight:400;font-size:15.5px}
+
+/* pills */
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;font-size:11.5px;font-weight:400;letter-spacing:.17em;text-transform:uppercase;white-space:nowrap}
+.dark .pill{border:1px solid rgba(255,255,255,.22);color:#dfe2e6}
+.light .pill{border:1px solid var(--l-line);color:var(--l-soft)}
+.pill.on{background:#eceef1;color:#16171a;border-color:#eceef1}
+.light .pill.on{background:#1d1f23;color:#eceef1;border-color:#1d1f23}
+
+/* CTA */
+.cta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:20px 22px;border-radius:24px;
+  background:linear-gradient(180deg,#f3f4f6,#d8dbdf);color:#17181b;font-size:16.5px;font-weight:400;line-height:1.35;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8);transition:transform .2s}
+.cta:active{transform:scale(.985)}
+.cta .ico{flex-shrink:0;width:22px;height:22px}
+.light .cta{background:linear-gradient(180deg,#2b2e33,#17181b);color:#eceef1;box-shadow:none}
+
+/* list rows */
+.list{margin-top:26px;border-bottom:1px solid var(--l-line)}
+.dark .list{border-color:var(--d-line)}
+.row{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:center;padding:15px 0;border-top:1px solid var(--l-line)}
+.dark .row{border-color:var(--d-line)}
+.row.top{align-items:start}
+.tile{width:52px;height:52px;border-radius:var(--r-tile);display:grid;place-items:center;flex-shrink:0}
+.light .tile{background:var(--l-tile);border:1px solid var(--l-tile-b);color:#2a2d31}
+.dark .tile{background:var(--d-tile);border:1px solid var(--d-tile-b);color:#dfe2e6}
+.row b{display:block;font-weight:400;font-size:18px;line-height:1.3}
+.row span{display:block;font-size:15px;line-height:1.45;margin-top:3px}
+.light .row span{color:var(--l-muted)} .dark .row span{color:var(--d-muted)}
+.row.plain{grid-template-columns:1fr}
+.row .num{font-size:30px;font-weight:300;line-height:1;letter-spacing:-.02em}
+
+/* cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.cards.one{grid-template-columns:1fr}
+.card{border-radius:var(--r-card);padding:20px 18px}
+.light .card{background:var(--l-card);border:1px solid var(--l-card-b)}
+.dark .card{background:var(--d-card);border:1px solid var(--d-line)}
+.card .ico{margin-bottom:16px}
+.card b{display:block;font-weight:400;font-size:17px;line-height:1.3}
+.card span{display:block;font-size:14.5px;line-height:1.45;margin-top:4px}
+.light .card span{color:var(--l-muted)} .dark .card span{color:var(--d-muted)}
+.card.wide{grid-column:1/-1}
+.card.ink{background:linear-gradient(160deg,#2c2f34,#17181b)!important;border:0!important;color:#eceef1;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;padding:22px 20px}
+.card.ink .tile{background:#33363b;border:1px solid rgba(255,255,255,.12);color:#e6e8eb}
+.card.ink .ico{margin:0}
+.card.ink span{color:#b3b7bd}
+.card.ink b{font-size:18px}
+.dark .card.ink{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.1)!important}
+
+/* status chips */
+.st{display:inline-block;margin-top:10px;font-size:11px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.st.ok{color:var(--ok);background:rgba(63,125,92,.12)}
+.dark .st.ok{color:var(--ok-d);background:rgba(127,195,160,.12)}
+.st.draft{color:var(--warn);background:rgba(154,106,31,.12)}
+.dark .st.draft{color:var(--warn-d);background:rgba(224,180,106,.12)}
+.st.later{color:var(--l-muted);background:rgba(0,0,0,.06)}
+.dark .st.later{color:var(--d-muted);background:rgba(255,255,255,.07)}
+
+/* flow */
+.flow{margin-top:26px;position:relative}
+.step{position:relative;display:grid;grid-template-columns:44px 1fr;gap:16px;padding-bottom:22px}
+.step:last-child{padding-bottom:0}
+.step::before{content:"";position:absolute;left:21.5px;top:46px;bottom:2px;width:1px}
+.dark .step::before{background:var(--d-line)} .light .step::before{background:var(--l-line)}
+.step:last-child::before{display:none}
+.step i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px;font-weight:400;letter-spacing:.06em}
+.dark .step i{border:1px solid rgba(255,255,255,.25);color:#e6e8eb}
+.light .step i{border:1px solid var(--l-line);background:var(--l-tile);color:#2a2d31}
+.step b{display:block;font-weight:400;font-size:18px;line-height:1.3;padding-top:10px}
+.step span{display:block;font-size:15px;line-height:1.5;margin-top:4px}
+.dark .step span{color:var(--d-muted)} .light .step span{color:var(--l-muted)}
+
+/* chat demo */
+.chat{margin-top:24px;border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.dark .chat{background:rgba(0,0,0,.25);border:1px solid var(--d-line)}
+.light .chat{background:#f1f2f4;border:1px solid var(--l-card-b)}
+.msg{max-width:86%;padding:11px 14px;border-radius:18px;font-size:15px;line-height:1.45;font-weight:300}
+.msg.in{align-self:flex-start;border-bottom-left-radius:6px}
+.dark .msg.in{background:#30333a;color:#e7e9ec} .light .msg.in{background:#fff;color:#1d1f22}
+.msg.out{align-self:flex-end;border-bottom-right-radius:6px}
+.dark .msg.out{background:#e6e8eb;color:#17181b} .light .msg.out{background:#24272c;color:#eceef1}
+.msg small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-bottom:4px}
+.chat-cap{font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-align:center;margin-bottom:2px}
+.dark .chat-cap{color:var(--d-muted)} .light .chat-cap{color:var(--l-muted)}
+.btns{display:flex;flex-wrap:wrap;gap:6px;align-self:flex-end;max-width:86%;justify-content:flex-end}
+.btns span{font-size:13px;padding:8px 12px;border-radius:12px;font-weight:400}
+.dark .btns span{border:1px solid rgba(255,255,255,.25);color:#e6e8eb} .light .btns span{border:1px solid #9da2a9;color:#26292d}
+
+/* accordion */
+.acc{margin-top:22px;border-bottom:1px solid var(--l-line)}
+.dark .acc{border-color:var(--d-line)}
+.acc details{border-top:1px solid var(--l-line)}
+.dark .acc details{border-color:var(--d-line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:17px 0;font-size:17.5px;font-weight:400;line-height:1.35}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .pm{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;transition:transform .25s}
+.light .acc summary .pm{border:1px solid var(--l-line)} .dark .acc summary .pm{border:1px solid rgba(255,255,255,.22)}
+.acc summary .pm::before{content:"+";font-size:17px;line-height:1;font-weight:300}
+.acc details[open] summary .pm{transform:rotate(45deg)}
+.acc .ab{padding:0 0 18px;font-size:15.5px;line-height:1.6}
+.light .acc .ab{color:var(--l-soft)} .dark .acc .ab{color:var(--d-soft)}
+.acc .ab ul{padding-left:0;list-style:none}
+.acc .ab li{position:relative;padding-left:18px;margin:7px 0}
+.acc .ab li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:1px;background:currentColor;opacity:.7}
+.acc .ab p+p,.acc .ab p+ul,.acc .ab ul+p{margin-top:10px}
+
+/* bullet list */
+.ul{list-style:none;margin-top:14px}
+.ul li{position:relative;padding:7px 0 7px 22px;font-size:16px;line-height:1.5}
+.ul li::before{content:"";position:absolute;left:2px;top:1.05em;width:9px;height:1px;background:currentColor;opacity:.7}
+.dark .ul li{color:var(--d-soft)} .light .ul li{color:var(--l-soft)}
+
+/* horizontal cards */
+.hs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:22px -24px 0;padding:0 24px 8px;scrollbar-width:none}
+.hs::-webkit-scrollbar{display:none}
+.hs>.hc{scroll-snap-align:start;flex:0 0 84%;border-radius:var(--r-card);padding:22px 20px;display:flex;flex-direction:column}
+@media (min-width:660px){.hs{margin:22px -48px 0;padding:0 48px 8px}.hs>.hc{flex-basis:70%}}
+.dark .hc{background:rgba(255,255,255,.05);border:1px solid var(--d-line)}
+.light .hc{background:var(--l-card);border:1px solid var(--l-card-b)}
+.hc .n{font-size:12px;letter-spacing:.26em;text-transform:uppercase;opacity:.7}
+.hc h3{margin-top:10px}
+.hc p{font-size:15px;line-height:1.55;margin-top:10px}
+.dark .hc p{color:var(--d-soft)} .light .hc p{color:var(--l-soft)}
+.hc .kv{margin-top:14px;font-size:14px;line-height:1.5}
+.hc .kv div{padding:7px 0;border-top:1px solid rgba(127,127,127,.25)}
+.hc .kv em{font-style:normal;display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.65;margin-bottom:2px}
+.swipe{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.dark .swipe{color:var(--d-muted)} .light .swipe{color:var(--l-muted)}
+.swipe .ico{width:16px;height:16px}
+
+/* quote */
+.quote{margin-top:22px;border-radius:var(--r-card);padding:22px 20px}
+.dark .quote{background:rgba(255,255,255,.05);border:1px solid var(--d-line)}
+.light .quote{background:var(--l-card);border:1px solid var(--l-card-b)}
+.quote .ar{font-family:'Amiri','Noto Naskh Arabic','Times New Roman',serif;direction:rtl;text-align:right;font-size:21px;line-height:1.9;font-weight:400}
+.quote .ru{font-size:15.5px;line-height:1.6;margin-top:10px}
+.quote .src{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12.5px;letter-spacing:.06em}
+.dark .quote .src,.dark .quote .ru{color:var(--d-soft)} .light .quote .src,.light .quote .ru{color:var(--l-soft)}
+.quote .src a{text-decoration:underline;text-underline-offset:3px}
+
+/* timeline */
+.tl{margin-top:24px}
+.tl-item{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--d-line)}
+.light .tl-item{border-color:var(--l-line)}
+.tl-item:last-child{border-bottom:1px solid var(--d-line)}
+.light .tl-item:last-child{border-color:var(--l-line)}
+.tl-item .w{font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding-top:4px}
+.dark .tl-item .w{color:var(--d-muted)} .light .tl-item .w{color:var(--l-muted)}
+.tl-item b{display:block;font-weight:400;font-size:17.5px;line-height:1.3}
+.tl-item span{display:block;font-size:14.5px;line-height:1.5;margin-top:4px}
+.dark .tl-item span{color:var(--d-muted)} .light .tl-item span{color:var(--l-muted)}
+
+/* prices */
+.seg{display:flex;padding:4px;border-radius:999px;margin-top:24px;gap:4px}
+.light .seg{background:#d6d9de;border:1px solid var(--l-card-b)}
+.dark .seg{background:rgba(255,255,255,.06);border:1px solid var(--d-line)}
+.seg button{flex:1;height:44px;border:0;border-radius:999px;background:transparent;font:400 14px/1 var(--f);letter-spacing:.06em;cursor:pointer;color:inherit}
+.light .seg button.on{background:#1d1f23;color:#eceef1}
+.dark .seg button.on{background:#eceef1;color:#17181b}
+.pk{display:none} .pk.on{display:block}
+.prow{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:14px 0;border-top:1px solid var(--l-line)}
+.dark .prow{border-color:var(--d-line)}
+.prow b{font-weight:400;font-size:16.5px;line-height:1.35}
+.prow span{display:block;font-size:13.5px;line-height:1.45;margin-top:2px}
+.light .prow span{color:var(--l-muted)} .dark .prow span{color:var(--d-muted)}
+.prow .p{font-size:17px;font-weight:400;white-space:nowrap}
+.prow .p s{opacity:.55;font-weight:300;margin-right:6px}
+.prow.gift .p{font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.ptotal{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:20px 0 4px;border-top:1px solid currentColor}
+.ptotal small{font-size:12px;letter-spacing:.24em;text-transform:uppercase;opacity:.7}
+.ptotal .big{font-size:clamp(30px,8.5vw,42px);font-weight:300;letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.month{margin-top:16px;border-radius:var(--r-card);padding:20px}
+.light .month{background:linear-gradient(160deg,#2c2f34,#17181b);color:#eceef1}
+.dark .month{background:rgba(255,255,255,.06);border:1px solid var(--d-line)}
+.month .row1{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.month .row1 b{font-weight:400;font-size:17px}
+.month .row1 .big{font-size:28px;font-weight:300;white-space:nowrap}
+.month p{font-size:14.5px;line-height:1.5;margin-top:8px;color:#b3b7bd}
+
+/* compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.cmp>div{border-radius:20px;padding:18px 16px}
+.light .cmp>div{background:var(--l-card);border:1px solid var(--l-card-b)}
+.dark .cmp>div{background:rgba(255,255,255,.05);border:1px solid var(--d-line)}
+.cmp small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.7}
+.cmp .big{font-size:26px;font-weight:300;margin-top:8px;letter-spacing:-.01em;line-height:1.1}
+.cmp ul{list-style:none;margin-top:10px;font-size:14px;line-height:1.5}
+.cmp li{padding:3px 0}
+.cmp .hl{background:linear-gradient(160deg,#2c2f34,#17181b)!important;color:#eceef1;border:0!important}
+
+/* note */
+.note{margin-top:20px;font-size:14px;line-height:1.55;padding:14px 16px;border-radius:16px}
+.light .note{background:rgba(255,255,255,.45);border:1px solid var(--l-card-b);color:var(--l-soft)}
+.dark .note{background:rgba(255,255,255,.04);border:1px solid var(--d-line);color:var(--d-soft)}
+
+/* contacts */
+.contact{display:grid;grid-template-columns:52px 1fr 22px;gap:16px;align-items:center;padding:16px 18px;border-radius:24px;margin-top:12px;
+  background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.12);transition:background .2s}
+.contact:hover{background:rgba(255,255,255,.07)}
+.contact small{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--d-muted)}
+.contact b{display:block;font-weight:300;font-size:19px;margin-top:2px}
+.contact>.ico{color:var(--d-muted);width:20px;height:20px}
+
+/* form */
+.q{margin-top:14px;border-radius:20px;padding:16px}
+.light .q{background:var(--l-card);border:1px solid var(--l-card-b)}
+.q label{display:block;font-size:15.5px;font-weight:400;line-height:1.4}
+.q label i{font-style:normal;display:block;font-size:13.5px;font-weight:300;color:var(--l-muted);margin-top:3px}
+.q textarea{width:100%;margin-top:10px;min-height:76px;resize:vertical;border-radius:14px;border:1px solid var(--l-card-b);background:#f7f8f9;
+  padding:12px 13px;font:300 16px/1.45 var(--f);color:var(--l-text)}
+.q textarea:focus{outline:2px solid #2a2d32;outline-offset:1px}
+.q .ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.q .ch input{position:absolute;opacity:0;pointer-events:none}
+.q .ch label{display:inline-block;font-size:14px;font-weight:400;padding:9px 14px;border-radius:999px;border:1px solid #a7acb3;cursor:pointer;margin:0}
+.q .ch input:checked+label{background:#1d1f23;color:#eceef1;border-color:#1d1f23}
+.q .ch input:focus-visible+label{outline:2px solid #2a2d32;outline-offset:2px}
+.form-btns{display:grid;gap:10px;margin-top:20px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;height:56px;border-radius:18px;font:400 16px/1 var(--f);cursor:pointer;border:0}
+.btn.ink{background:linear-gradient(180deg,#2b2e33,#17181b);color:#eceef1}
+.btn.line{background:transparent;border:1px solid #9aa0a7;color:var(--l-text)}
+.btn .ico{width:19px;height:19px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#eceef1;color:#16171a;padding:12px 18px;border-radius:14px;
+  font-size:14.5px;font-weight:400;opacity:0;transition:.3s;z-index:80;pointer-events:none;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer of a page */
+.pgfoot{display:flex;justify-content:space-between;align-items:center;margin-top:52px;padding-top:18px;border-top:1px solid var(--l-line)}
+.dark .pgfoot{border-color:var(--d-line)}
+.pgfoot svg{height:19px;width:auto}
+.dark .pgfoot svg{fill:#e2e4e8} .light .pgfoot svg{fill:#26292d}
+.pgfoot span{font-size:12.5px;letter-spacing:.32em}
+.dark .pgfoot span{color:var(--d-muted)} .light .pgfoot span{color:var(--l-muted)}
+.endmark{width:min(64%,330px);height:auto;fill:#e2e4e8;margin-top:56px}
+
+/* reveal */
+@media (prefers-reduced-motion:no-preference){
+  .js .rv{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .js .rv.in{opacity:1;transform:none}
+}
+@media (max-width:380px){
+  .pg{padding-left:18px;padding-right:18px}
+  .hs{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+  .cards{grid-template-columns:1fr}
+  .row{grid-template-columns:46px 1fr;gap:14px}.tile{width:46px;height:46px}
+  .topbar .brand span{display:none}
+}
+@media print{
+  .topbar,.menu,.toast{display:none!important}
+  body{background:#fff}
+  .pg{break-inside:avoid;border-radius:0;margin:0}
+  .rv{opacity:1!important;transform:none!important}
+}
+
+/* ---------- service configurator ---------- */
+.svc{margin-top:30px;border-radius:24px;overflow:hidden}
+.light .svc{background:#f2f3f5;border:1px solid var(--l-card-b)}
+.dark .svc{background:rgba(255,255,255,.045);border:1px solid var(--d-line)}
+.svc-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 18px 16px}
+.light .svc-head{background:linear-gradient(160deg,#2c2f34,#17181b);color:#eceef1}
+.dark .svc-head{background:linear-gradient(180deg,#f3f4f6,#d9dce0);color:#17181b}
+.svc-head small{display:block;font-size:11px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;opacity:.7}
+.svc-total{display:block;font-weight:300;font-size:clamp(26px,7.4vw,32px);letter-spacing:-.02em;margin-top:4px;line-height:1.1}
+.svc-total s{font-size:17px;opacity:.55;margin-right:8px}
+.svc-total.bump{animation:bump .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes bump{40%{transform:scale(1.05)}}
+.sw{display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;flex-shrink:0}
+.sw input{position:absolute;opacity:0;pointer-events:none}
+.sw-ui{width:48px;height:28px;border-radius:999px;position:relative;transition:background .2s}
+.light .sw-ui{background:rgba(255,255,255,.22)} .dark .sw-ui{background:rgba(0,0,0,.18)}
+.sw-ui::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.light .sw-ui::after{background:#eceef1} .dark .sw-ui::after{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.sw input:checked+.sw-ui{background:#5fa17d}
+.sw input:checked+.sw-ui::after{transform:translateX(20px)}
+.sw input:focus-visible+.sw-ui{outline:2px solid currentColor;outline-offset:2px}
+.sw em{font-style:normal;font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.svc.off .svc-body{opacity:.4}
+.svc.off .svc-total{opacity:.6}
+.svc-body{padding:2px 18px 18px;transition:opacity .25s}
+.svc-sub{font-size:11px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;margin:20px 0 6px}
+.light .svc-sub{color:var(--l-muted)} .dark .svc-sub{color:var(--d-muted)}
+.svc-std{list-style:none}
+.svc-std li{position:relative;padding:6px 0 6px 28px;font-size:15px;line-height:1.45}
+.light .svc-std li{color:var(--l-soft)} .dark .svc-std li{color:var(--d-soft)}
+.svc-std li::before{content:"";position:absolute;left:4px;top:.72em;width:12px;height:6px;border-left:1.7px solid currentColor;border-bottom:1.7px solid currentColor;transform:rotate(-45deg);opacity:.85}
+.svc-std.gift li::before{border-color:#5fa17d;opacity:1}
+.opt{position:relative;display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:center;padding:13px 0;cursor:pointer;border-top:1px solid var(--l-line)}
+.dark .opt{border-color:var(--d-line)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .box{width:24px;height:24px;border-radius:8px;display:grid;place-items:center;transition:background .15s,border-color .15s}
+.light .opt .box{border:1.5px solid #8f959c;background:#fff}
+.dark .opt .box{border:1.5px solid rgba(255,255,255,.4)}
+.opt .box::after{content:"";width:10px;height:5px;border-left:2px solid transparent;border-bottom:2px solid transparent;transform:rotate(-45deg) translate(1px,-1px)}
+.light .opt input:checked+.box{background:#1d1f23;border-color:#1d1f23}
+.light .opt input:checked+.box::after{border-color:#fff}
+.dark .opt input:checked+.box{background:#eceef1;border-color:#eceef1}
+.dark .opt input:checked+.box::after{border-color:#17181b}
+.opt input:focus-visible+.box{outline:2px solid currentColor;outline-offset:2px}
+.opt b{display:block;font-weight:400;font-size:15.5px;line-height:1.3}
+.opt span{display:block;font-size:13px;line-height:1.4;margin-top:2px}
+.light .opt span{color:var(--l-muted)} .dark .opt span{color:var(--d-muted)}
+.opt em{font-style:normal;font-size:14.5px;font-weight:400;white-space:nowrap}
+.opt.qty{grid-template-columns:1fr auto;cursor:default}
+.opt-p{display:block;font-style:normal;font-size:13px;margin-top:4px;opacity:.8}
+.step-ui{display:flex;align-items:center;gap:4px}
+.step-ui button{width:40px;height:40px;border-radius:12px;background:transparent;font:300 20px/1 var(--f);color:inherit;cursor:pointer}
+.light .step-ui button{border:1px solid #a3a8ae} .dark .step-ui button{border:1px solid rgba(255,255,255,.3)}
+.step-ui output{min-width:26px;text-align:center;font-size:17px;font-weight:400}
+.svc-note,.svc-warn,.svc-giftnote{font-size:13.5px;line-height:1.5;margin-top:14px;padding:12px 14px;border-radius:14px}
+.light .svc-note{background:#e3e5e8;color:var(--l-soft)} .dark .svc-note{background:rgba(255,255,255,.05);color:var(--d-soft)}
+.svc-warn{background:rgba(154,106,31,.12);color:var(--warn)} .dark .svc-warn{color:var(--warn-d);background:rgba(224,180,106,.1)}
+.svc-giftnote{background:rgba(63,125,92,.1);color:var(--ok)} .dark .svc-giftnote{color:var(--ok-d);background:rgba(127,195,160,.1)}
+
+/* summary */
+.presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:24px}
+.presets span{width:100%;font-size:11.5px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:var(--l-muted);margin-bottom:2px}
+button.pill{background:transparent;font-family:var(--f);cursor:pointer}
+.sum-list{margin-top:18px}
+.sum-list a.prow{color:inherit}
+.sum-list .prow.off b,.sum-list .prow.off .p{opacity:.45}
+.sum-list .prow .p small{display:block;text-align:right;font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+.mrow{display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:1.45;color:#b3b7bd;margin-top:8px}
+.mrow b{font-weight:400;white-space:nowrap;color:#e3e5e8}
+#sum-svc .prow .p{font-size:15px}
+.floatsum{position:fixed;left:50%;bottom:14px;z-index:40;display:flex;align-items:center;gap:10px;padding:11px 14px 11px 18px;border-radius:999px;
+  background:rgba(23,24,27,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#eceef1;box-shadow:0 12px 30px rgba(0,0,0,.35);
+  transform:translate(-50%,160%);transition:transform .35s cubic-bezier(.2,.8,.2,1);max-width:calc(100% - 24px);white-space:nowrap;border:1px solid rgba(255,255,255,.1)}
+.floatsum.show{transform:translate(-50%,0)}
+.floatsum span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--d-muted)}
+.floatsum b{font-weight:400;font-size:17px}
+.floatsum em{font-style:normal;font-size:13px;color:var(--d-muted)}
+.floatsum .ico{width:18px;height:18px}
+@media print{.floatsum{display:none!important}.svc.off{display:none}}
+
+@media (max-width:400px){.floatsum span{display:none}.floatsum em{font-size:12px}.floatsum{gap:8px;padding:10px 12px 10px 16px}}
+.txt .st{margin:0 4px 6px 0;vertical-align:middle}
+
+.legend{display:grid;gap:10px;margin-top:20px;font-size:14.5px;line-height:1.4}
+.legend div{display:flex;align-items:center;gap:12px}
+.legend .st{margin:0;min-width:104px;text-align:center;flex-shrink:0}
+.light .legend span:last-child{color:var(--l-soft)} .dark .legend span:last-child{color:var(--d-soft)}
+
+.st{white-space:nowrap}
+.card .st{font-size:10.5px;letter-spacing:.06em}
+
+.deal-plus{margin-top:16px;border-radius:22px;padding:20px;background:linear-gradient(160deg,#2c2f34,#17181b);color:#eceef1}
+.deal-plus small{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#a4a9b0}
+.deal-plus .big{font-size:clamp(30px,8.5vw,40px);font-weight:300;letter-spacing:-.02em;color:#8fd0ad;margin-top:6px;line-height:1.1}
+.deal-plus p{font-size:14.5px;line-height:1.5;color:#b3b7bd;margin-top:6px}
+
+/* ---------- ShamEl: copy boxes ---------- */
+.copybox{margin-top:14px;border-radius:20px;padding:16px 16px 14px}
+.dark .copybox{background:rgba(255,255,255,.05);border:1px solid var(--d-line)}
+.light .copybox{background:var(--l-card);border:1px solid var(--l-card-b)}
+.copybox .cb-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.copybox .cb-head b{font-weight:400;font-size:17px;line-height:1.3}
+.copybox .cb-head small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.65;margin-bottom:3px}
+.copybox .cb-text{white-space:pre-wrap;word-break:break-word;font:300 15px/1.55 var(--f);margin-top:12px;padding:12px 14px;border-radius:14px}
+.dark .copybox .cb-text{background:rgba(0,0,0,.28);color:#e6e8eb}
+.light .copybox .cb-text{background:#f6f7f8;color:#1d1f22}
+.copybox .cb-text.url{font-size:13px;line-height:1.45}
+.copybox .cb-note{font-size:14px;line-height:1.5;margin-top:10px}
+.dark .copybox .cb-note{color:var(--d-muted)} .light .copybox .cb-note{color:var(--l-muted)}
+.copy-btn{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px;border-radius:999px;font:400 13px/1 var(--f);letter-spacing:.04em;cursor:pointer;flex-shrink:0;background:transparent}
+.dark .copy-btn{border:1px solid rgba(255,255,255,.28);color:#e6e8eb}
+.light .copy-btn{border:1px solid #9aa0a7;color:#26292d}
+.copy-btn .ico{width:15px;height:15px}
+.copy-btn.done{background:#5fa17d;border-color:#5fa17d;color:#fff}
+.copybox .cb-or{font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-top:14px;opacity:.6}
+
+/* ---------- ShamEl: loss calculator ---------- */
+.lossbox{margin-top:24px;border-radius:24px;padding:18px;background:#f2f3f5;border:1px solid var(--l-card-b)}
+.loss-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--l-line)}
+.loss-row:first-child{border-top:0;padding-top:2px}
+.loss-row b{display:block;font-weight:400;font-size:16px;line-height:1.3}
+.loss-row span{display:block;font-size:13.5px;color:var(--l-muted);margin-top:2px}
+.loss-row .step-ui output{min-width:74px;font-size:16px}
+.loss-out{margin-top:14px;border-radius:20px;padding:18px 20px;background:linear-gradient(160deg,#2c2f34,#17181b);color:#eceef1}
+.loss-out small{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#a4a9b0}
+.loss-out .big{font-size:clamp(32px,9vw,44px);font-weight:300;letter-spacing:-.02em;line-height:1.1;margin-top:6px}
+.loss-out p{font-size:14px;line-height:1.5;color:#b3b7bd;margin-top:6px}
+
+/* ---------- ShamEl: product card mock ---------- */
+.pcard{margin-top:24px;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1fr}
+.dark .pcard{background:#f4f5f7;color:#17181b}
+.light .pcard{background:#fff;border:1px solid var(--l-card-b);color:#17181b}
+.pcard-cap{font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-align:center;margin-top:24px}
+.dark .pcard-cap{color:var(--d-muted)} .light .pcard-cap{color:var(--l-muted)}
+.pcard-cap+.pcard{margin-top:10px}
+.pimg{aspect-ratio:5/4;background:
+  radial-gradient(120% 80% at 50% 105%,rgba(255,255,255,.18),transparent 60%),
+  linear-gradient(160deg,#3a2f35 0%,#1d1a1c 60%,#120f11 100%);
+  position:relative;display:flex;align-items:flex-end;padding:14px}
+.pimg .tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#f1e7ec;background:rgba(0,0,0,.35);padding:6px 10px;border-radius:999px}
+.pimg .sil{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:34%;height:86%;
+  background:linear-gradient(180deg,#5a4650,#2b2227);border-radius:46% 46% 8% 8%/22% 22% 6% 6%;opacity:.9}
+.pimg .sil::before{content:"";position:absolute;left:50%;top:-12%;transform:translateX(-50%);width:40%;height:22%;border-radius:50% 50% 44% 44%;background:#4a3a42}
+.pbody{padding:16px 16px 18px}
+.pbody .pn{font-size:16.5px;font-weight:400;line-height:1.3}
+.pbody .pp{font-size:22px;font-weight:400;margin-top:6px}
+.pbody .ps{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#6a6f77;margin-top:14px}
+.sizes{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sizes span{min-width:42px;height:36px;display:grid;place-items:center;border-radius:10px;border:1px solid #c3c7cd;font-size:14px}
+.sizes span.on{background:#17181b;color:#fff;border-color:#17181b}
+.sizes span.no{opacity:.35;text-decoration:line-through}
+.pbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.pbtns span{height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:400}
+.pbtns span:first-child{background:#17181b;color:#fff}
+.pbtns span:last-child{border:1px solid #9aa0a7}
+.pbtns .ico{width:17px;height:17px}
+.pmeta{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:#5f646c}
+.pmeta span{display:flex;align-items:center;gap:6px}
+.pmeta .ico{width:15px;height:15px}
+
+/* ---------- small helpers ---------- */
+.chat .msg.late{opacity:.9}
+.msg .meta-n{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.55;margin-top:6px}
+.num-row{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px 0;border-top:1px solid var(--d-line)}
+.light .num-row{border-color:var(--l-line)}
+.num-row:last-child{border-bottom:1px solid var(--d-line)}
+.light .num-row:last-child{border-color:var(--l-line)}
+.num-row i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px;letter-spacing:.06em}
+.dark .num-row i{border:1px solid rgba(255,255,255,.25);color:#e6e8eb}
+.light .num-row i{border:1px solid var(--l-line);background:var(--l-tile);color:#2a2d31}
+.num-row b{display:block;font-weight:400;font-size:18px;line-height:1.3;padding-top:2px}
+.num-row span{display:block;font-size:15px;line-height:1.55;margin-top:5px}
+.dark .num-row span{color:var(--d-soft)} .light .num-row span{color:var(--l-soft)}
+.num-row em{display:block;font-style:normal;font-size:13px;line-height:1.5;margin-top:8px;padding:9px 12px;border-radius:12px}
+.dark .num-row em{background:rgba(224,180,106,.1);color:var(--warn-d)}
+.light .num-row em{background:rgba(154,106,31,.1);color:var(--warn)}
+
+/* ---------- mobile fixes ---------- */
+h1,h2,h3{overflow-wrap:break-word}
+.cover h1{font-size:clamp(24px,7.5vw,46px)}
+.tl-item{grid-template-columns:104px 1fr;column-gap:14px}
+.tl-item .w{white-space:nowrap}
+.copybox .cb-head{flex-wrap:wrap;row-gap:10px}
+.copy-btn,.pbtns span,.contact b,.month .row1 .big{white-space:nowrap}
+.month .row1{flex-wrap:wrap;row-gap:4px}
+.cmp .big{font-size:22px}
+@media (max-width:360px){
+  .cmp{grid-template-columns:1fr}
+  .contact b{font-size:16.5px}
+  .cover .meta{grid-template-columns:1fr}
+}
+@media (max-width:480px){.cmp{grid-template-columns:1fr}}
+
+.month .mrow.split span{color:#c9ccd1}
+.month .mrow.split b{color:#9fd5b6}
+.month .mrow.split.first{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14)}
+
+
+.nrow{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--l-line)} .dark .nrow{border-color:var(--d-line)}
+.nrow i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px;border:1px solid var(--l-line)} .dark .nrow i{border-color:rgba(255,255,255,.25)}
+.nrow b{display:block;font-weight:400;font-size:18px;line-height:1.3} .nrow span{display:block;font-size:15px;line-height:1.5;margin-top:4px} .light .nrow span{color:var(--l-muted)} .dark .nrow span{color:var(--d-muted)}
+.nrow em{display:inline-block;font-style:normal;font-size:13.5px;margin-top:8px;padding:5px 11px;border-radius:9px;background:rgba(63,125,92,.14);color:var(--ok)} .dark .nrow em{color:var(--ok-d)}
+.lossbox{margin-top:4px;border-radius:24px;padding:18px} .light .lossbox{background:#f2f3f5;border:1px solid var(--l-card-b)} .dark .lossbox{background:rgba(255,255,255,.045);border:1px solid var(--d-line)}
+.rg{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:baseline;padding:8px 0} .rg span{font-size:15px;line-height:1.4} .rg b{font-weight:400;font-size:17px;white-space:nowrap} .rg input{grid-column:1/-1;width:100%;height:34px;accent-color:#26292e;cursor:pointer}
+.loss-out{margin-top:10px;border-radius:18px;padding:18px;background:linear-gradient(160deg,#2c2f34,#17181b);color:#eceef1} .loss-out small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#a4a9b0;line-height:1.5;display:block} .loss-out .big{font-size:clamp(31px,9vw,42px);font-weight:300;letter-spacing:-.02em;margin-top:6px;white-space:nowrap} .loss-out p{font-size:14.5px;color:#b3b7bd;margin-top:6px}
+.copybox{margin-top:14px;border-radius:20px;padding:16px} .dark .copybox{background:rgba(255,255,255,.045);border:1px solid var(--d-line)} .light .copybox{background:#f2f3f5;border:1px solid var(--l-card-b)}
+.cb-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start} .cb-head>div{min-width:0} .cb-head small{display:block;font-size:12.5px;line-height:1.4;opacity:.72} .cb-head b{display:block;font-weight:400;font-size:17px;line-height:1.3;margin-top:3px;overflow-wrap:anywhere}
+.copy-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:0 14px;border-radius:999px;font:400 14px/1 var(--f);white-space:nowrap;cursor:pointer;background:transparent;color:inherit;flex-shrink:0} .dark .copy-btn{border:1px solid rgba(255,255,255,.28)} .light .copy-btn{border:1px solid #9aa0a7} .copy-btn .ico{width:16px;height:16px} .copy-btn:active{transform:scale(.97)}
+.cb-text{white-space:pre-line;margin-top:12px;border-radius:14px;padding:13px 14px;font-size:15.5px;line-height:1.5;overflow-wrap:anywhere} .dark .cb-text{background:rgba(0,0,0,.28)} .light .cb-text{background:#fff}
+.cb-note{font-size:14px;line-height:1.5;margin-top:10px} .dark .cb-note{color:var(--d-muted)} .light .cb-note{color:var(--l-muted)}
+.scr{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px} .scr img{width:100%;height:auto;border-radius:16px;border:1px solid rgba(127,127,127,.35)} .scr b{display:block;font-weight:400;font-size:16px;margin-top:10px} .scr span{font-size:13.5px;opacity:.7}
+.svs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px} .sv{border-radius:18px;padding:10px;display:flex;flex-direction:column;min-width:0} .dark .sv{background:rgba(255,255,255,.045);border:1px solid var(--d-line)} .light .sv{background:#f2f3f5;border:1px solid var(--l-card-b)} .sv.best{outline:2px solid #5fa17d;outline-offset:-1px}
+.sv img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%} .sv.em img{border-radius:12px;object-fit:contain;background:#fff;padding:8px} .sv b{font-weight:400;font-size:15px;line-height:1.3;margin-top:10px;text-align:center} .sv span{font-size:13px;line-height:1.35;opacity:.72;text-align:center;margin:2px 0 10px;flex:1} .sv .copy-btn{width:100%;padding:0 4px;font-size:13.5px;min-height:44px} .sv .copy-btn .ico{display:none}
+.svs.four{grid-template-columns:repeat(4,1fr)} .svs.four span{display:none} .svs.four b{flex:1;margin-bottom:8px} @media (max-width:560px){.svs.four{grid-template-columns:repeat(2,1fr)}.svs.four .sv{padding:14px}} @media (max-width:380px){.svs{grid-template-columns:1fr 1fr}}
+.twrap{overflow-x:auto;margin:22px -4px 0;padding:0 4px} .t{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4} .t th{font-weight:400;font-size:13px;text-align:left;padding:0 12px 10px 0;opacity:.7;vertical-align:bottom} .t td{padding:12px 12px 12px 0;border-top:1px solid var(--l-line);vertical-align:top} .dark .t td{border-color:var(--d-line)} .t b{font-weight:500} .t td:last-child,.t th:last-child{padding-right:0} .t.sum td:not(:first-child),.t.sum th:not(:first-child){text-align:right;white-space:nowrap} .t .ok{color:var(--ok);font-weight:400} .t .bad{color:#a8443c;font-weight:400} .dark .t .ok{color:var(--ok-d)} .dark .t .bad{color:#e39a92}
+.rls{display:grid;gap:10px;margin-top:6px} .rl{display:grid;grid-template-columns:1fr auto;gap:4px 14px;width:100%;text-align:left;border-radius:18px;padding:15px 16px;font:inherit;color:inherit;cursor:pointer} .dark .rl{background:rgba(255,255,255,.045);border:1px solid var(--d-line)} .light .rl{background:#f2f3f5;border:1px solid var(--l-card-b)} .rl b{font-weight:400;font-size:16.5px;line-height:1.3} .rl em{font-style:normal;font-size:14.5px;text-align:right;max-width:120px;line-height:1.3} .rl span{grid-column:1/-1;font-size:14.5px;line-height:1.45;opacity:.74} .rl i{grid-column:1/-1;font-style:normal;font-size:13.5px;text-decoration:underline;text-underline-offset:3px;margin-top:3px}
+.hk{display:block;font-size:17px;line-height:1.35} .hk small{display:block;font-size:13px;opacity:.65;margin-bottom:3px} .acc .src{font-size:14px;opacity:.75} .acc .ab b{font-weight:500}
+.stk{display:grid;grid-template-columns:124px 1fr;gap:16px;align-items:center;margin-top:24px;border-radius:18px;padding:16px;background:#fff;color:#131417} .stk svg{width:124px;height:124px} .stk b{display:block;font-weight:600;font-size:22px;line-height:1.1;letter-spacing:-.01em} .stk span{display:block;font-size:14.5px;line-height:1.4;margin-top:8px;color:#3d4046} .stk i{display:block;font-style:normal;font-size:13.5px;margin-top:10px;color:#c4161a}
+.cl{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-top:1px solid var(--l-line);font-size:15.5px} .dark .cl{border-color:var(--d-line)} .cl b{font-weight:400;white-space:nowrap}
+.cb-head{flex-wrap:nowrap!important} .cb-head .copy-btn{margin:0!important} .nick{font-size:19px;margin:42px 0 4px}
+@media (max-width:560px){.t.resp,.t.resp tbody,.t.resp tr{display:block}.t.resp thead{display:none}.t.resp tr{padding:14px 0;border-top:1px solid var(--l-line)} .dark .t.resp tr{border-color:var(--d-line)} .t.resp td{display:flex;justify-content:space-between;gap:16px;border:0!important;padding:3px 0;text-align:right} .t.resp td::before{content:attr(data-l);opacity:.65;text-align:left;flex:none} .t.resp td:first-child{font-size:17px;text-align:left;padding-bottom:7px} .t.resp td:first-child::before{display:none}}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px} @media (max-width:560px){.ba{grid-template-columns:1fr}} .pf{border-radius:20px;padding:16px;background:#0c0f14;color:#f1f3f5;border:1px solid rgba(255,255,255,.14)} .pf.old{opacity:.72} .pf.new{border-color:#5fa17d} .pf small{font-size:13px;opacity:.75} .pft{display:flex;gap:13px;align-items:center;margin-top:10px} .pft img{width:74px;height:74px;border-radius:50%;object-fit:cover;flex:none} .pf b{display:block;font-weight:500;font-size:16px;line-height:1.3} .pf span{display:block;font-size:13px;line-height:1.35;color:#a4abb5;margin-top:3px} .pf p{font-size:15px;line-height:1.5;margin-top:11px} .pf i{display:block;font-style:normal;font-size:14.5px;color:#9db8ff;margin-top:3px}
+.dark .rg input{accent-color:#eceef1}
+.cb-head small{font-size:13px!important;letter-spacing:0!important;text-transform:none!important} .pill{font-size:12.5px;letter-spacing:.1em} .meta small,.contact small,.loss-out small,.svc-head small{font-size:12.5px!important;letter-spacing:.14em} .sv b{overflow-wrap:anywhere;hyphens:auto}
+.cta+.cta{margin-top:10px} .fn{font-size:12.5px;line-height:1.55;margin-top:30px;color:var(--d-muted)} .light .fn{color:var(--l-muted)} .ba{display:grid;gap:10px;margin-top:20px} .menu a{font-size:16px;padding:11px 2px} .menu-panel{max-height:100dvh;overflow-y:auto}
+.rg input:focus-visible,.copy-btn:focus-visible,.rl:focus-visible,.acc summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="m78" viewBox="40 -700 1708 720"><path transform="translate(0 0)" d="M796 0L796 -26C727 -26 716 -26 716 -71L716 -612C716 -657 727 -657 796 -657L796 -683L669 -683C648 -683 647 -682 641 -667L425 -81L209 -667C203 -682 202 -683 181 -683L53 -683L53 -657C122 -657 133 -657 133 -612L133 -98C133 -73 133 -26 53 -26L53 0C76 -2 118 -2 143 -2C168 -2 210 -2 233 0L233 -26C153 -26 153 -73 153 -98L153 -653L154 -653L389 -16C393 -6 395 0 403 0C411 0 413 -6 417 -16L654 -658L655 -658L655 -71C655 -26 644 -26 575 -26L575 0C602 -2 656 -2 685 -2C714 -2 769 -2 796 0Z"/><path transform="translate(850 0)" d="M451 -623L451 -645L216 -645C99 -645 97 -658 93 -677L75 -677L46 -490L64 -490C67 -509 74 -560 86 -579C92 -587 166 -587 183 -587L403 -587L292 -422C218 -311 167 -161 167 -30C167 -18 167 16 203 16C239 16 239 -18 239 -31L239 -77C239 -241 267 -349 313 -418L451 -623Z"/><path transform="translate(1309 0)" d="M425 -163C425 -254 364 -296 324 -323C310 -333 302 -338 272 -360C335 -392 399 -440 399 -517C399 -608 311 -661 230 -661C139 -661 59 -595 59 -504C59 -479 65 -436 104 -398C114 -388 156 -358 183 -339C138 -316 33 -261 33 -151C33 -48 131 16 228 16C335 16 425 -61 425 -163ZM365 -517C365 -424 261 -371 256 -371C256 -371 254 -371 246 -377L141 -448C133 -453 93 -484 93 -531C93 -592 156 -638 228 -638C307 -638 365 -582 365 -517ZM388 -138C388 -64 314 -8 230 -8C139 -8 70 -73 70 -152C70 -231 131 -297 200 -328L325 -243C340 -232 388 -199 388 -138Z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h3"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 21h18M6 17v-4M11 17V8M16 17v-6M21 17V5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+<symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9.2 8.6c-.1 3.3 2.9 6.3 6.2 6.2l.9-1.4-1.9-1-1 1c-1.2-.5-2.2-1.5-2.7-2.7l1-1-1-1.9z"/></symbol>
+<symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.5 4 2.5 11.3l6.6 2.4L18 7.5l-6.7 7.6 7.4 5.4z"/></symbol>
+<symbol id="i-max" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.7A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 14.5v-5l3.5 3.5 3.5-3.5v5"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-filter" viewBox="0 0 24 24"><path d="M22 3H2l8 9.46V19l4 2v-8.54z"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l4 2"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8z"/><path d="M19 14l.8 2.2 2.2.8-2.2.8L19 20l-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16V5a2 2 0 0 1 2-2h11"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 7H5a2 2 0 0 1 0-4h13v4"/><path d="M3 5v14a2 2 0 0 0 2 2h15V7"/><path d="M16 14h.01"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><path d="m16 13 5.2 3.1a.5.5 0 0 0 .8-.4V8.3a.5.5 0 0 0-.8-.4L16 11"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+<symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 7.5h13l-1 13.5h-11z"/><path d="M9 7.5a3 3 0 0 1 6 0"/></symbol><symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6h11.5v10H2.5zM14 9.5h4l3 3.2V16h-7"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></symbol><symbol id="i-ruler" viewBox="0 0 24 24"><rect x="2" y="7.5" width="20" height="9" rx="1.5"/><path d="M6 7.5v4M10 7.5v3M14 7.5v4M18 7.5v3"/></symbol><symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol></defs></svg>
+<header class="topbar"><a class="brand" href="#top" aria-label="В начало"><svg viewBox="0 0 1708 720" role="img" aria-label="M78"><use href="#m78"/></svg><span>LUX AUTO</span></a><div class="tb-btns"><a class="tb-btn" href="https://wa.me/79289217878" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Написать</a><button class="tb-btn solid" type="button" data-menu-open aria-label="Содержание"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button></div></header>
+<div class="menu" id="menu" aria-hidden="true"><nav class="menu-panel" aria-label="Содержание"><div class="menu-head"><span>Содержание</span><button class="tb-btn" type="button" data-menu-close aria-label="Закрыть"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div><a href="#good"><b>01</b>Что уже сильно</a><a href="#gaps"><b>02</b>Где уходят люди</a><a href="#money"><b>03</b>Где здесь деньги</a><a href="#day"><b>04</b>Как пройдёт ваш день</a><a href="#demo"><b>05</b>Демо: потрогать руками</a><a href="#shop"><b>06</b>Магазин для покупателя</a><a href="#cab"><b>07</b>Кабинеты: менеджер и вы</a><a href="#ai"><b>08</b>ИИ-администратор</a><a href="#photo"><b>09</b>Сегодня: фото и эмблема</a><a href="#bio"><b>10</b>Сегодня: шапки и ссылки</a><a href="#today"><b>11</b>Сегодня: закреп и ответы</a><a href="#maps"><b>12</b>Сегодня: карты и канал</a><a href="#viral"><b>13</b>Ролики: что залетело</a><a href="#ideas"><b>14</b>Ролики: 12 идей для вас</a><a href="#funnel"><b>15</b>Воронка: от ролика до сделки</a><a href="#partners"><b>16</b>Мойки, шиномонтажи, детейлинг</a><a href="#import"><b>17</b>Машины из-за границы</a><a href="#ads"><b>18</b>Платная реклама</a><a href="#extra"><b>19</b>Идеи сверху</a><a href="#time"><b>20</b>Когда всё заработает</a><a href="#cost"><b>21</b>Сколько это стоит</a><a href="#next"><b>22</b>Начнём</a></nav></div>
+<main class="doc" id="top">
+<section class="pg dark cover"><div class="eyebrow plain rv">Коммерческое предложение · декабрь 2026</div>
+<svg class="mark rv" viewBox="0 0 1708 720" role="img" aria-label="M78"><use href="#m78"/></svg><div class="rule rv"></div>
+<h1 class="rv">Три площадки LUX AUTO, которые работают почти без вас</h1>
+<p class="lead rv">Али, мы посмотрели ваш профиль, три площадки, карты и соседей по рынку. Здесь всё в одном месте: что исправить сегодня, рабочее демо магазина, где вы видите все три точки с телефона, и сколько это стоит в месяц.</p>
+<div class="pills rv"><span class="pill">Магазин</span><span class="pill">Кабинеты</span><span class="pill">ИИ-администратор</span><span class="pill">Упаковка</span><span class="pill">Ролики</span><span class="pill">Партнёры</span></div>
+<div class="meta rv"><div><small>Для</small><b>Али, LUX AUTO</b></div><div><small>От</small><b>Студия М78, Лабазан</b></div></div><a class="cta rv" href="https://m78-sites.github.io/lux-auto-demo/" target="_blank" rel="noopener"><span>Открыть демо магазина</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>01 / 23</span></div></section>
+<section class="pg light" id="good"><div class="eyebrow rv">Что есть</div><h2 class="rv">Имя уже работает</h2><p class="lead rv">Вы сами сказали: «13 лет работали на своё имя, а теперь наше имя работает на нас». Цифры это подтверждают.</p><div class="cards rv"><div class="card"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg><b>133 тысячи</b><span>подписчиков у вас лично</span></div><div class="card"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><b>664 тысячи</b><span>просмотров у ролика «Продан за 1 минуту»</span></div><div class="card"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><b>Три площадки</b><span>Кизилюрт, Махачкала, Хасавюрт</span></div><div class="card"><svg class="ico" aria-hidden="true"><use href="#i-wallet"/></svg><b>Комиссия 2%</b><span>одно из самых сильных условий, а знают о нём немногие</span></div></div><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-video"/></svg></div><div><b>Ваше лицо продаёт лучше всего</b><span>Ролик площадки вместе с вами набирает 14–21 тысячу просмотров. Без вас около двух тысяч.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></div><div><b>Вас зовут дальше</b><span>Буйнакск, Кизляр, Чечня. Вы ответили: «Меня не хватает». Это и решаем.</span></div></div></div><div class="cards one rv"><div class="card ink"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></div><div><b>Главное</b><span>Поток людей есть. Нужно, чтобы каждый получал ответ, цену и адрес, а вы видели всё с одного экрана.</span></div></div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>02 / 23</span></div></section>
+<section class="pg dark" id="gaps"><div class="eyebrow rv">Разбор</div><h2 class="rv">Где сейчас уходят люди</h2><p class="lead rv">Проверено 17 декабря 2026: профиль, 135 публикаций трёх площадок, ссылки, карты.</p><div class="list rv"><div class="nrow"><i>01</i><div><b>Нажать не на что</b><span>В вашей шапке номер WhatsApp написан текстом. Ссылки нет ни одной, городов и площадок тоже нет.</span><em>Исправляется за 5 минут, тексты ниже</em></div></div><div class="nrow"><i>02</i><div><b>«Цена?» остаётся без цены</b><span>У вас 29 публикаций, где люди спрашивали. Под 17 ответа не видно. На площадках часто отправляют обратно в ролик: «в конце видео».</span></div></div><div class="nrow"><i>03</i><div><b>Девять телефонов</b><span>На три площадки девять разных номеров. Человек не понимает, куда писать, а вы не видите, кто написал.</span></div></div><div class="nrow"><i>04</i><div><b>Папка «В наличии» стоит с апреля</b><span>В Махачкале последняя история от 26.04.2026. Покупатель звонит по машинам, которых давно нет.</span></div></div><div class="nrow"><i>05</i><div><b>Хасавюрта нет на картах</b><span>Самая аккуратная точка, а в Яндексе и 2ГИС её не найти. По запросу выходит чужой «Люкс Авто» из Тамбовской области.</span></div></div><div class="nrow"><i>06</i><div><b>Имя написано четырьмя способами</b><span>LUX_AUTO, Lux Avto, Lux auto, LuxAuto. В Кизилюрте на карте пять машин по 1 ₽.</span></div></div><div class="nrow"><i>07</i><div><b>Отзыв без ответа</b><span>2ГИС, Махачкала: «обслуживание дно», 30 июля. Рейтинг 3,7.</span><em>Готовый ответ есть ниже</em></div></div><div class="nrow"><i>08</i><div><b>Аватар читается как реклама</b><span>Картинка из нейросети с мелкими надписями. В ленте видно тёмный кружок, а не вас.</span><em>Новые фото ниже, сохраняются кнопкой</em></div></div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>03 / 23</span></div></section>
+<section class="pg light" id="money"><div class="eyebrow rv">Деньги</div><h2 class="rv">Что даёт плюс, а не просто красоту</h2><p class="lead rv">Шапка и карты наводят порядок. Зарабатывают другие три вещи.</p><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-wallet"/></svg></div><div><b>Купить дешевле</b><span>Больше предложений на выкуп, есть из чего выбирать. Поэтому строим сеть наводчиков и форму «Продать машину».</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></div><div><b>Продать быстрее</b><span>Машина, которая стоит второй месяц, держит ваши деньги. Система показывает такие красным и сама собирает их в ролик.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg></div><div><b>Больше машин без своих денег</b><span>Комиссия 2%. Хозяин видит показы своей машины по ссылке, доверяет и оставляет её вам.</span></div></div></div><div class="label rv">Посчитайте на своих цифрах</div><div class="lossbox rv" id="frz"><div class="rg"><span>Машин стоит дольше 45 дней</span><b id="fz-n"></b><input type="range" min="1" max="30" value="5" id="fr-n" aria-label="Сколько машин"></div>
+<div class="rg"><span>Сколько в среднем вложено в одну</span><b id="fz-p"></b><input type="range" min="300000" max="6000000" step="100000" value="1800000" id="fr-p" aria-label="Вложено в машину"></div>
+<div class="loss-out"><small>Столько ваших денег стоит на месте</small><div class="big" id="fz-o"></div><p id="fz-t"></p></div></div><p class="note rv">Это арифметика по вашим числам, а не обещание. Рост продаж заранее никто честно не назовёт. Мерить будем три цифры: сколько дней стоит машина, сколько машин на комиссии, сколько предложений на выкуп.</p><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>04 / 23</span></div></section>
+<section class="pg dark" id="day"><div class="eyebrow rv">Точка Б</div><h2 class="rv">Как пройдёт ваш день</h2><p class="lead rv">Три площадки работают, вы заходите в телефон несколько раз на пару минут.</p><div class="tl rv"><div class="tl-item"><div class="w">9:30</div><div><b>Обход сделан</b><span>Менеджеры прошли площадки и отсканировали QR на каждой машине. Вы видите: 14 из 14, 7 из 7, 6 из 6.</span></div></div><div class="tl-item"><div class="w">11:00</div><div><b>Предлагают Камри</b><span>Шиномонтаж прислал машину: просит 2 350 000, рынок 2 850 000. Вы нажимаете «Берём».</span></div></div><div class="tl-item"><div class="w">13:00</div><div><b>Просят скидку</b><span>Менеджер просит снизить цену на машину, которая стоит 38 дней. «Да» или «Нет», и цена меняется на сайте.</span></div></div><div class="tl-item"><div class="w">15:00</div><div><b>Продали</b><span>Пришла сумма, скидка и фото договора. Машина сама ушла с сайта.</span></div></div><div class="tl-item"><div class="w">18:00</div><div><b>Ролик за час</b><span>Система собрала четыре машины, которые стоят дольше всех. Вы снимаете один ролик.</span></div></div><div class="tl-item"><div class="w">21:30</div><div><b>Сводка</b><span>Одно сообщение: что продали, что приехало, кто не ответил, что ждёт вашего решения.</span></div></div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>05 / 23</span></div></section>
+<section class="pg light" id="demo"><div class="eyebrow rv">Демо</div><h2 class="rv">Магазин уже можно открыть</h2><p class="lead rv">Это не картинка. Нажимайте всё: то, что сделает менеджер, сразу появится у покупателя и у вас. Фото и цены с обложек ваших роликов, остальные цифры для примера.</p><div class="scr rv"><a href="https://m78-sites.github.io/lux-auto-demo/" target="_blank" rel="noopener"><img loading="lazy" src="img/scr-shop.webp" alt="Покупатель" width="585" height="1266"><b>Покупатель</b><span>Магазин</span></a><a href="https://m78-sites.github.io/lux-auto-demo/manager.html" target="_blank" rel="noopener"><img loading="lazy" src="img/scr-man.webp" alt="Менеджер" width="585" height="1266"><b>Менеджер</b><span>Свой кабинет</span></a><a href="https://m78-sites.github.io/lux-auto-demo/ali.html" target="_blank" rel="noopener"><img loading="lazy" src="img/scr-ali.webp" alt="Вы" width="585" height="1266"><b>Вы</b><span>Все три точки</span></a></div><div class="label rv">Попробуйте за три минуты</div><div class="flow rv"><div class="step"><i>1</i><div><b>Зайдите как менеджер</b><span>Нажмите «Добавить машину», потом «Подставить пример». Система сама разберёт строку: марку, год, пробег, цену.</span></div></div><div class="step"><i>2</i><div><b>Выставьте машину</b><span>Она сразу на сайте. Рядом готовый пост, наклейка с QR и сколько людей ждут такую.</span></div></div><div class="step"><i>3</i><div><b>Отметьте другую проданной</b><span>Укажите сумму. Машина уйдёт с сайта.</span></div></div><div class="step"><i>4</i><div><b>Откройте экран «Али»</b><span>В ленте уже видно, кто что сделал, какая была скидка и что ждёт вашего решения.</span></div></div></div><a class="cta rv" href="https://m78-sites.github.io/lux-auto-demo/" target="_blank" rel="noopener"><span>Открыть магазин</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="cta rv" href="https://m78-sites.github.io/lux-auto-demo/manager.html" target="_blank" rel="noopener"><span>Кабинет менеджера</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="cta rv" href="https://m78-sites.github.io/lux-auto-demo/ali.html" target="_blank" rel="noopener"><span>Ваш экран</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>06 / 23</span></div></section>
+<section class="pg dark" id="shop"><div class="eyebrow rv">Магазин</div><h2 class="rv">Что видит покупатель</h2><p class="lead rv">Обычный сайт показывает машины. Этот отвечает на вопросы, которые вам задают под каждым роликом.</p><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-wallet"/></svg></div><div><b>Ваша цена и зачёркнутая рыночная</b><span>Средняя по открытым объявлениям, тот же год и мотор. Дороже рынка или вровень, зачёркнутой цены нет. Скидку не рисуем.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div><div><b>Сначала минусы</b><span>Скол, резина, второй ключ. Видно до звонка, поэтому приезжают те, кто готов брать.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg></div><div><b>Схема кузова</b><span>Нажал на дверь и увидел: заводская или крашена.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg></div><div><b>ТПО, ГТД, учёт</b><span>Простыми словами у каждой машины. Об этом вас спрашивали под десятью публикациями.</span></div></div></div><div class="acc rv"><details><summary>Ещё десять вещей внутри<span class="pm"></span></summary><div class="ab"><ul><li>Свайп машин на первом экране</li><li>Поиск по-простому: «камри», «гелик», «до 2 млн»</li><li>Запись на осмотр в пару нажатий, без звонка</li><li>Обмен: подвинул цену своей машины и увидел доплату</li><li>«Ждать такую машину»: приедет похожая, человеку придёт сообщение</li><li>Сердечко: снизилась цена, придёт уведомление</li><li>Продать свою: форма с фото и счётчик комиссии 2%</li><li>Кабинет хозяина машины на комиссии</li><li>Проданные машины и за сколько дней ушли</li><li>Каждая площадка: адрес, маршрут, свой номер</li></ul></div></details><details><summary>Номера машин на фото<span class="pm"></span></summary><div class="ab"><p>Система сама закрывает госномер табличкой LUX AUTO. Фото чище, и чужие номера не гуляют по интернету.</p></div></details><details><summary>Почему не Авито<span class="pm"></span></summary><div class="ab"><p>Авито остаётся. Но там рядом с вашей машиной чужие, а здесь только ваши. Одна карточка уходит и на сайт, и файлом на доски, повторно заполнять не нужно.</p></div></details></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>07 / 23</span></div></section>
+<section class="pg light" id="cab"><div class="eyebrow rv">Кабинеты</div><h2 class="rv">Менеджер делает, вы видите</h2><p class="lead rv">У каждой площадки свой вход. Менеджер Хасавюрта не видит деньги Кизилюрта. Вы видите всё.</p><div class="label rv">Менеджер, с телефона</div><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-edit"/></svg></div><div><b>Машина одной строкой</b><span>«Камри 2020, пробег 88, цена 2 800, комиссия, крашено крыло». Можно голосом. Система сама заполнит карточку.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div><div><b>«Продана» в два нажатия</b><span>Сумма, откуда пришёл покупатель, фото договора.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg></div><div><b>Цену сам не снижает</b><span>Отправляет вам просьбу. Решаете вы.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg></div><div><b>Утренний обход</b><span>QR на стекле каждой машины. Не хватает одной, и вы узнаете об этом в 9:30, а не через неделю.</span></div></div></div><div class="label rv">Вы</div><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></div><div><b>Деньги на площадках</b><span>Сколько вложено, где застряло, что осталось с каждой продажи.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></div><div><b>Светофор по дням</b><span>До 30 дней зелёный, 30–44 жёлтый, от 45 красный.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-video"/></svg></div><div><b>«Машины недели»</b><span>Готовый план ролика из тех машин, что стоят дольше всех.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></div><div><b>Спросить</b><span>«Что стоит дольше месяца?» Ответ по вашей базе, не по памяти менеджера.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg></div><div><b>Сводка в 21:30</b><span>И сразу, если случилось важное: продажа, выкуп ниже рынка, плохой отзыв.</span></div></div></div><p class="note rv">Экран ставится на телефон как приложение. Чтобы вы открывали его каждый день, в нём нет лишнего: сверху всегда то, что ждёт именно вас.</p><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>08 / 23</span></div></section>
+<section class="pg dark" id="ai"><div class="eyebrow rv">ИИ-администратор</div><h2 class="rv">Отвечает, пока вы на площадке</h2><p class="lead rv">Знает каждую машину со склада: цену, город, учёт. Отвечает сразу, днём и ночью, и передаёт человека нужной точке.</p><div class="chat rv"><div class="chat-cap">Пример переписки</div><div class="msg in">Ассаламу алейкум, цена GLC? И где стоит</div><div class="msg out">Ва алейкум ассалам! GLC 250 Coupe, 2 650 000 ₽. Стоит в Кизилюрте, трасса Р-217. Когда удобно приехать, сегодня или завтра?</div><div class="msg in">А Камри 21 года в обмен возьмёте?</div><div class="msg out">Рассматриваем. Пришлите, пожалуйста, 4 фото, пробег и за сколько отдаёте. Али посмотрит и назовёт доплату</div></div><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></div><div><b>WhatsApp, Telegram, MAX и сайт</b><span>Все номера и переписки в одном окне. Рядом с WhatsApp сразу даём Telegram, MAX и звонок: он работает с перебоями, и терять людей из-за этого не нужно.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg></div><div><b>Не притворяется человеком</b><span>На прямой вопрос отвечает честно. Сложное сразу передаёт живому менеджеру.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div><div><b>Не выдумывает</b><span>Цену и наличие берёт только со склада. Нет данных, так и пишет: «уточню и отвечу».</span></div></div></div><p class="note rv">Первую неделю отвечает только с проверкой: ответ готовит ИИ, кнопку нажимает менеджер. Когда увидите, что ответы хорошие, включим сам.</p><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>09 / 23</span></div></section>
+<section class="pg light" id="photo"><div class="eyebrow rv">Сделать сегодня</div><h2 class="rv">Новые аватарки</h2><p class="lead rv">Нажмите «Сохранить», и фото сразу в телефоне. Дальше: «Редактировать профиль», «Изменить фото». Никакой нейросети, это кадры из ваших роликов.</p><div class="label rv">Ваш личный профиль</div><div class="svs rv"><div class="sv best"><img loading="lazy" src="img/ava-ali-1.jpg" alt="Улыбка"><b>Улыбка</b><span>Советуем это</span><button type="button" class="copy-btn" data-save="img/ava-ali-1.jpg" data-name="ali-ava-1.jpg"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/ava-ali-2.jpg" alt="С жестом"><b>С жестом</b><span>Живее</span><button type="button" class="copy-btn" data-save="img/ava-ali-2.jpg" data-name="ali-ava-2.jpg"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/ava-ali-3.jpg" alt="На площадке"><b>На площадке</b><span>За спиной вывеска</span><button type="button" class="copy-btn" data-save="img/ava-ali-3.jpg" data-name="ali-ava-3.jpg"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div></div><div class="label rv">Одна эмблема на три площадки</div><p class="txt rv">Эмблема у вас уже есть, на Махачкале. Мы перерисовали её в высоком качестве, без размытых краёв. Ставим одинаковую всем трём: человек видит знак и понимает, что это одна компания.</p><div class="svs rv"><div class="sv best"><img loading="lazy" src="img/ava-lux-dark.png" alt="Тёмная"><b>Тёмная</b><span>Советуем на все три</span><button type="button" class="copy-btn" data-save="img/ava-lux-dark.png" data-name="lux-auto-ava-dark.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/ava-lux-light.png" alt="Светлая"><b>Светлая</b><span>Как сейчас в Махачкале</span><button type="button" class="copy-btn" data-save="img/ava-lux-light.png" data-name="lux-auto-ava-light.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/ava-lux-mhk.png" alt="С городом"><b>С городом</b><span>Махачкала</span><button type="button" class="copy-btn" data-save="img/ava-lux-mhk.png" data-name="lux-auto-mahachkala.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div></div><div class="svs rv"><div class="sv "><img loading="lazy" src="img/ava-lux-kiz.png" alt="С городом"><b>С городом</b><span>Кизилюрт</span><button type="button" class="copy-btn" data-save="img/ava-lux-kiz.png" data-name="lux-auto-kizilyurt.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/ava-lux-has.png" alt="С городом"><b>С городом</b><span>Хасавюрт</span><button type="button" class="copy-btn" data-save="img/ava-lux-has.png" data-name="lux-auto-hasavyurt.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv em"><img loading="lazy" src="img/emblem.png" alt="Эмблема"><b>Эмблема</b><span>Без фона, для печати</span><button type="button" class="copy-btn" data-save="img/emblem.png" data-name="lux-auto-emblema.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div></div><div class="label rv">Обложки для актуального</div><div class="svs four rv"><div class="sv "><img loading="lazy" src="img/cov-1.png" alt="Продать"><b>Продать</b><span>Обложка</span><button type="button" class="copy-btn" data-save="img/cov-1.png" data-name="lux-cover-1.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/cov-2.png" alt="В наличии"><b>В наличии</b><span>Обложка</span><button type="button" class="copy-btn" data-save="img/cov-2.png" data-name="lux-cover-2.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/cov-3.png" alt="Кизилюрт"><b>Кизилюрт</b><span>Обложка</span><button type="button" class="copy-btn" data-save="img/cov-3.png" data-name="lux-cover-3.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/cov-4.png" alt="Махачкала"><b>Махачкала</b><span>Обложка</span><button type="button" class="copy-btn" data-save="img/cov-4.png" data-name="lux-cover-4.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/cov-5.png" alt="Хасавюрт"><b>Хасавюрт</b><span>Обложка</span><button type="button" class="copy-btn" data-save="img/cov-5.png" data-name="lux-cover-5.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/cov-6.png" alt="Выдачи"><b>Выдачи</b><span>Обложка</span><button type="button" class="copy-btn" data-save="img/cov-6.png" data-name="lux-cover-6.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/cov-7.png" alt="Как купить"><b>Как купить</b><span>Обложка</span><button type="button" class="copy-btn" data-save="img/cov-7.png" data-name="lux-cover-7.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div><div class="sv "><img loading="lazy" src="img/cov-8.png" alt="Обо мне"><b>Обо мне</b><span>Обложка</span><button type="button" class="copy-btn" data-save="img/cov-8.png" data-name="lux-cover-8.png"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg>Сохранить</button></div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>10 / 23</span></div></section>
+<section class="pg dark" id="bio"><div class="eyebrow rv">Сделать сегодня</div><h2 class="rv">Шапки четырёх аккаунтов</h2><p class="lead rv">Скопируйте и вставьте. Всё проверено по длине: описание в Instagram* не больше 150 знаков, название ссылки около 30.</p><div class="ba rv"><div class="pf old"><small>Сейчас</small><div class="pft"><img src="img/ava-now.webp" alt="Сейчас" loading="lazy"><div><b>Выкуп продажа авто</b><span>Покупки и розничная торговля · Профиль, сгенерированный ИИ</span></div></div><p>89286811137 WhatsApp</p></div><div class="pf new"><small>Будет</small><div class="pft"><img src="img/ava-ali-1.jpg" alt="Будет" loading="lazy"><div><b>Али LUX AUTO | выкуп и продажа авто</b><span>Автомобили</span></div></div><p>Выкуп, продажа, обмен. Комиссия 2%<br>13 лет с машинами<br>Кизилюрт, Махачкала, Хасавюрт<br>Продать или купить ↓</p><i>Продать машину</i><i>Махачкала, Коркмасова 108</i><i>Хасавюрт, шоссе 110</i></div></div><div class="nick rv">@ali_lux_auto</div><div class="copybox rv"><div class="cb-head"><div><small>Имя</small><b>По нему находят в поиске</b></div><button class="copy-btn" type="button" data-copy="cp1"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp1">Али LUX AUTO | выкуп и продажа авто</div></div><div class="copybox rv"><div class="cb-head"><div><small>Описание · 103 из 150</small><b>Кто вы, что делаете, где</b></div><button class="copy-btn" type="button" data-copy="cp2"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp2">Выкуп, продажа, обмен. Комиссия 2%
+13 лет с машинами
+Кизилюрт, Махачкала, Хасавюрт
+Продать или купить ↓</div></div><p class="txt rv">Ссылки: «Редактировать профиль», «Ссылки», «Добавить внешнюю ссылку». Можно до пяти. Короткие, влезают целиком.</p><div class="copybox rv"><div class="cb-head"><div><small>Ссылка 1, название</small><b>Продать машину</b></div><button class="copy-btn" type="button" data-copy="cp3"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp3">wa.me/79286811137</div></div><div class="copybox rv"><div class="cb-head"><div><small>Ссылка 2, название</small><b>Махачкала, Коркмасова 108</b></div><button class="copy-btn" type="button" data-copy="cp4"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp4">wa.me/79882950777</div></div><div class="copybox rv"><div class="cb-head"><div><small>Ссылка 3, название</small><b>Хасавюрт, шоссе 110</b></div><button class="copy-btn" type="button" data-copy="cp5"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp5">wa.me/79342222242</div></div><p class="note rv">Четвёртой встанет магазин, когда выберете адрес сайта. Категория: «Автомобили» вместо «Покупки и розничная торговля». И уберите метку «Профиль, сгенерированный ИИ»: «Редактировать профиль», переключатель про ИИ. Она стоит прямо под вашим именем.</p><div class="nick rv">@lux_auto.kiz</div><div class="copybox rv"><div class="cb-head"><div><small>Имя</small><b>Кизилюрт</b></div><button class="copy-btn" type="button" data-copy="cp6"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp6">LUX AUTO Кизилюрт | авто с пробегом</div></div><div class="copybox rv"><div class="cb-head"><div><small>Описание · 95 из 150</small><b>Кизилюрт</b></div><button class="copy-btn" type="button" data-copy="cp7"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp7">Машины в наличии, выкуп, обмен
+Комиссия 2%
+Нижний Чирюрт, трасса Р-217
+Цена и фото в WhatsApp ↓</div><p class="cb-note">Ссылка: wa.me/79286811137. Сейчас ссылки нет совсем.</p></div><div class="nick rv">@luxauto.mhk</div><div class="copybox rv"><div class="cb-head"><div><small>Имя</small><b>Махачкала</b></div><button class="copy-btn" type="button" data-copy="cp8"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp8">LUX AUTO Махачкала | авто с пробегом</div></div><div class="copybox rv"><div class="cb-head"><div><small>Описание · 87 из 150</small><b>Махачкала</b></div><button class="copy-btn" type="button" data-copy="cp9"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp9">Машины в наличии, выкуп, обмен
+Комиссия 2%
+ул. Коркмасова, 108
+Цена и фото в WhatsApp ↓</div><p class="cb-note">Ссылка: wa.me/79882950777. Вторую уберите, одна кнопка работает лучше двух.</p></div><div class="nick rv">@lux_auto_has</div><div class="copybox rv"><div class="cb-head"><div><small>Имя</small><b>Хасавюрт</b></div><button class="copy-btn" type="button" data-copy="cp10"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp10">LUX AUTO Хасавюрт | авто с пробегом</div></div><div class="copybox rv"><div class="cb-head"><div><small>Описание · 93 из 150</small><b>Хасавюрт</b></div><button class="copy-btn" type="button" data-copy="cp11"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp11">Машины в наличии, выкуп, обмен
+Комиссия 2%
+Махачкалинское шоссе, 110
+Цена и фото в WhatsApp ↓</div><p class="cb-note">Ссылка: wa.me/79342222242. Адреса в шапке сейчас нет.</p></div><div class="label rv">Чтобы в чате сразу был текст</div><div class="flow rv"><div class="step"><i>1</i><div><b>WhatsApp Business</b><span>Меню «Инструменты», «Короткая ссылка».</span></div></div><div class="step"><i>2</i><div><b>Включите «Шаблон сообщения»</b><span>Вставьте текст ниже и сохраните.</span></div></div><div class="step"><i>3</i><div><b>Скопируйте ссылку</b><span>Она вида wa.me/message/КОД. Короткая, и текст уже внутри. Поставьте её вместо обычной.</span></div></div></div><div class="copybox rv"><div class="cb-head"><div><small>Текст для шаблона</small><b>Одинаковый на трёх номерах</b></div><button class="copy-btn" type="button" data-copy="cp12"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp12">Ассаламу алейкум! Пишу из Instagram, интересует машина</div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>11 / 23</span></div></section>
+<section class="pg light" id="today"><div class="eyebrow rv">Сделать сегодня</div><h2 class="rv">Закреп, подписи, ответы</h2><p class="lead rv">Готовые тексты. Квадратные скобки замените на свои.</p><div class="label rv">Закреп, три ролика</div><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-mega"/></svg></div><div><b>Продать машину: выкуп или 2%</b><span>Самое сильное условие сказано вслух на третьей минуте одного ролика. Ему место в закрепе.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg></div><div><b>Рассказ о себе</b><span>Ролик от 9 декабря: велосипеды, мойка, шиномонтаж «Люкс», три площадки.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></div><div><b>Выдача машины</b><span>Самый тёплый ролик с покупателем.</span></div></div></div><div class="label rv">Тексты</div><div class="copybox rv"><div class="cb-head"><div><small>Подпись к ролику с машиной</small><b>Чтобы не спрашивали «цена?»</b></div><button class="copy-btn" type="button" data-copy="cp13"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp13">[Марка, модель], [год]
+[Цена] ₽. Комиссии с покупателя нет
+
+Пробег [..] км
+Учёт: [РФ / ТПО / ГТД]
+Крашено: [детали или «нет»]
+Минус: [один честный]
+
+Стоит: [город, адрес]
+WhatsApp [номер этой площадки]</div><p class="cb-note">Строку «Комиссии с покупателя нет» оставьте, только если это так.</p></div><div class="copybox rv"><div class="cb-head"><div><small>Ответ под роликом</small><b>На «Цена?»</b></div><button class="copy-btn" type="button" data-copy="cp14"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp14">Ва алейкум ассалам! [2 650 000] ₽, стоит в [Кизилюрте]. Фото и видео скинули вам в директ</div></div><div class="copybox rv"><div class="cb-head"><div><small>Приветствие WhatsApp Business</small><b>Отвечает сразу, пока вы заняты</b></div><button class="copy-btn" type="button" data-copy="cp15"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp15">Ассаламу алейкум! Это LUX AUTO.
+
+Хотите купить: напишите марку и до какой суммы.
+Хотите продать: пришлите 4 фото, год, пробег и цену.
+
+Ответим и назовём площадку, куда подъехать.</div></div><div class="copybox rv"><div class="cb-head"><div><small>2ГИС, Махачкала</small><b>Ответ на отзыв от 30 июля</b></div><button class="copy-btn" type="button" data-copy="cp16"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp16">Ассаламу алейкум. Это Али, LUX AUTO. Жаль, что вы уехали с таким впечатлением. Напишите мне в WhatsApp +7 928 681-11-37: когда были и с кем говорили. Разберусь сам и отвечу вам лично.</div><p class="cb-note">Этот ответ читает не только автор отзыва, а все, кто выбирает, куда ехать.</p></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>12 / 23</span></div></section>
+<section class="pg dark" id="maps"><div class="eyebrow rv">Сделать сегодня</div><h2 class="rv">Карты и Telegram-канал</h2><p class="lead rv">На трёх точках одинаковое имя и описание. В канал машины попадают раньше, чем в ролики.</p><div class="label rv">Карты</div><div class="copybox rv"><div class="cb-head"><div><small>Название</small><b>Яндекс Карты и 2ГИС</b></div><button class="copy-btn" type="button" data-copy="cp17"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp17">LUX AUTO, авто с пробегом</div></div><div class="copybox rv"><div class="cb-head"><div><small>Описание</small><b>Для каждой карточки</b></div><button class="copy-btn" type="button" data-copy="cp18"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp18">Машины с пробегом в наличии. Выкуп в день обращения, обмен, комиссия 2%. Три площадки: Кизилюрт, трасса Р-217; Махачкала, Коркмасова, 108; Хасавюрт, Махачкалинское шоссе, 110.</div><p class="cb-note">«В день обращения» оставьте, если так и есть. Хасавюрт добавляем с нуля, в Кизилюрте убираем машины по 1 ₽.</p></div><div class="label rv">Telegram-канал «Новые машины»</div><div class="copybox rv"><div class="cb-head"><div><small>Название</small><b>Канал</b></div><button class="copy-btn" type="button" data-copy="cp19"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp19">LUX AUTO | новые машины</div></div><div class="copybox rv"><div class="cb-head"><div><small>Описание</small><b>Зачем подписываться</b></div><button class="copy-btn" type="button" data-copy="cp20"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp20">Новые машины трёх площадок раньше, чем в Instagram. Цена, минусы, учёт и город сразу в посте. Кизилюрт, Махачкала, Хасавюрт.</div></div><div class="copybox rv"><div class="cb-head"><div><small>Первый закреплённый пост</small><b>Канал</b></div><button class="copy-btn" type="button" data-copy="cp21"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp21">Ассаламу алейкум! Это канал LUX AUTO.
+
+Здесь машины появляются первыми, потом уже в роликах. В каждом посте цена, минусы, учёт и где стоит.
+
+Продаёте? Выкуп или комиссия 2%.
+
+Кизилюрт +7 928 681-11-37
+Махачкала +7 988 295-07-77
+Хасавюрт +7 934 222-22-42</div><p class="cb-note">Посты в канал система берёт из карточки машины сама.</p></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>13 / 23</span></div></section>
+<section class="pg light" id="viral"><div class="eyebrow rv">Ролики</div><h2 class="rv">Что залетело в вашей нише</h2><p class="lead rv">Цифры сняли 17 декабря 2026. Берём приём, а не чужой ролик. Музыку не берём нигде: по подсчёту Aubrium на 1 000 рилсов о машинах, свой звук работает не хуже песни.</p><div class="label rv">Instagram*</div><div class="rls rv"><button type="button" class="rl" data-copytext="https://www.instagram.com/p/DSxq7keDwV0/"><b>Угадывает BMW с закрытыми глазами</b><em>642 тыс. лайков</em><span>Дилер BMW, США. 264 тысячи раз переслали. Опыт видно без слов</span><i>Скопировать ссылку</i></button><button type="button" class="rl" data-copytext="https://www.instagram.com/p/De1GWCaxp-C/"><b>«Когда после “китайца” хочешь обратно нормальную машину»</b><em>84 тыс. лайков</em><span>Авторынок в Алматы. 136 тысяч раз переслали. Каждый узнал себя или друга</span><i>Скопировать ссылку</i></button><button type="button" class="rl" data-copytext="https://www.instagram.com/p/DPGjKNBCLwV/"><b>«Какие три машины покупают только…»</b><em>19 тыс. лайков</em><span>Подбор авто, Москва. 1 225 комментариев. Хозяева этих машин спорят</span><i>Скопировать ссылку</i></button></div><div class="label rv">YouTube Shorts</div><div class="rls rv"><a class="rl" href="https://www.youtube.com/shorts/CxUDwQqDgqM" target="_blank" rel="noopener"><b>Подарил деду машину через 15 лет</b><em>21,6 млн просмотров</em><span>Частный канал. Машина повод, ролик про благодарность</span></a><a class="rl" href="https://www.youtube.com/shorts/dRNg9q0I3ds" target="_blank" rel="noopener"><b>Перекупы у дороги оценивают GLS</b><em>14,4 млн</em><span>Империя Авто. Ждёшь одну цифру: сколько дадут</span></a><a class="rl" href="https://www.youtube.com/shorts/_12DTR3n0JE" target="_blank" rel="noopener"><b>Как освежают машину перед продажей</b><em>7,3 млн</em><span>Vitales Koles. Полкапота до и после</span></a><a class="rl" href="https://www.youtube.com/shorts/qXFHEUXgZMs" target="_blank" rel="noopener"><b>«Торг только у капота»</b><em>5,7 млн</em><span>LasAuto. Двадцать секунд, все узнали себя</span></a><a class="rl" href="https://www.youtube.com/shorts/TAgG6PQi3hs" target="_blank" rel="noopener"><b>Дилер считает машину в обмен</b><em>3,9 млн</em><span>Салон в США, 4 тысячи подписчиков. 8 400 комментариев: хозяин и дилер не сошлись</span></a><a class="rl" href="https://www.youtube.com/shorts/BfZciVllsko" target="_blank" rel="noopener"><b>«За 350 заберу?»</b><em>2,8 млн</em><span>РИХТОВКА313. Звонок, который был у каждого</span></a><a class="rl" href="https://www.youtube.com/shorts/AxCZxXmMsds" target="_blank" rel="noopener"><b>Просто рынок Дагестана</b><em>1,7 млн</em><span>Махачкала. Пятнадцать секунд и цена Приоры</span></a><a class="rl" href="https://www.youtube.com/shorts/KYkMKm0q0AI" target="_blank" rel="noopener"><b>«40 машин не могу продать»</b><em>198 тыс. за два дня</em><span>Вышел 15 декабря. Просит совета, люди помогают</span></a></div><div class="label rv">Где искать самим</div><div class="acc rv"><details><summary>Сервисы с залетевшими роликами<span class="pm"></span></summary><div class="ab"><ul><li><b>LiveDune, «Тренды Reels»</b>: топ по теме и хештегу, русские ролики. Неделя бесплатно, потом от 2 300 ₽ в месяц</li><li><b>Reelsy</b>: рилсы по нише и словам, разбор первой фразы. Первые бесплатно, 499 ₽ в месяц</li><li><b>Writelo</b>: отобранные вручную, русский рынок. Первые 6 бесплатно, 699 ₽</li><li><b>Rank Kiwi</b>: расширение для браузера, сортирует рилсы любого профиля по просмотрам. Бесплатно</li><li><b>YouTube</b>: поиск, фильтр Shorts. Слова: «перекуп авто», «торг за машину», used car dealer</li></ul><p>Нам хватит бесплатных и одной пробной недели. Подборку под вас делаем раз в месяц сами.</p></div></details></div><div class="cards one rv"><div class="card ink"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg></div><div><b>Что это значит для вас</b><span>Обход «вот машина, вот цена» нужен для продажи, но новых людей приводит хуже всего. Приводят сценки, живой торг, честные цифры и выдача ключей.</span></div></div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>14 / 23</span></div></section>
+<section class="pg dark" id="ideas"><div class="eyebrow rv">Ролики</div><h2 class="rv">12 роликов, переделанных под вас</h2><p class="lead rv">Снимаются одним телефоном на площадке. Первая фраза уже готова, она же текстом на экране.</p><div class="acc rv"><details><summary><span class="hk"><small>Новые люди</small>«С закрытыми глазами. 13 лет с машинами, проверим»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Вам завязывают глаза. Хлопают дверью, заводят мотор, дают потрогать руль. Вы называете марку.</p><p><b>Чем кончается.</b> Последнюю машину угадать почти нельзя. «Ставьте в комментарии, какую следующую».</p><p class="src">Приём: дилер BMW, 642 тысячи лайков</p></div></details><details><summary><span class="hk"><small>Застрявшая машина</small>«Хорошая машина. Стоит второй месяц. Что я делаю не так?»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Ходите вокруг, показываете хорошее, потом плохое, на экране цена.</p><p><b>Чем кончается.</b> «Самый дельный совет завтра сделаю и покажу». Через день вторая серия.</p><p class="src">Приём: «40 машин не могу продать»</p></div></details><details><summary><span class="hk"><small>Выкуп</small>«Он хочет миллион двести. Сейчас посчитаем, сколько дам я»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Вы и хозяин у машины. Называете плюсы, потом минусы, у каждого сумма на экране.</p><p><b>Чем кончается.</b> Сошлись, рукопожатие. Нет: «Цену мою знаешь, надумаешь, приезжай». Над хозяином не шутим.</p><p class="src">Приём: дилер считает машину в обмен, 3,9 млн</p></div></details><details><summary><span class="hk"><small>Новые люди</small>«Алло, брат. Машина пятьсот? За триста пятьдесят отдашь?»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Вы играете обоих: в кепке покупатель, без кепки вы сами. Он машину не видел, но уже скидывает.</p><p><b>Чем кончается.</b> «Приезжай, у машины поговорим». По дороге называете все три площадки.</p><p class="src">Приём: «За 350 заберу?», 2,8 млн</p></div></details><details><summary><span class="hk"><small>Продажа</small>«Выложил в два часа. Засекаем, когда заберут»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Время на экране, цена, главное о машине, звонки, рукопожатие.</p><p><b>Чем кончается.</b> Время продажи. Не ушла, так и скажите: «Вечер, стоит. Разберёмся почему». Без постановки.</p><p class="src">Приём: ваш «Продан за 1 минуту», 664 тысячи</p></div></details><details><summary><span class="hk"><small>Доверие</small>«Сейчас буду ругать свою машину. Потом скажу цену»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Толщиномер по кузову, где крашено, что менять и почём, как проверили пробег.</p><p><b>Чем кончается.</b> «Лучше узнаешь от меня, чем потом от мастера».</p><p class="src">Приём: «Как освежают машину», наоборот</p></div></details><details><summary><span class="hk"><small>Продажа</small>«У тебя пятьсот тысяч. Что заберёшь у меня сегодня?»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Пять машин по пять секунд: модель, год, цена, один минус.</p><p><b>Чем кончается.</b> «Я бы взял третью. А ты?» Серия: до 500, до миллиона, до двух.</p><p class="src">Приём: «Просто рынок Дагестана», 1,7 млн</p></div></details><details><summary><span class="hk"><small>Доверие и выкуп</small>«Показываю, сколько заработал на этой машине. До рубля»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Цифры копятся на экране: купил, полировка, резина, сколько дней стояла, продал.</p><p><b>Чем кончается.</b> «Осталось столько. Много или мало?» Сильнее всего выпуск, где заработали мало.</p><p class="src">Приём: купил, вложил, продал, 2,7 млн</p></div></details><details><summary><span class="hk"><small>Комиссия</small>«Хозяин хотел скинуть цену. Я попросил один день»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Скотч посередине капота, полируем половину, снимаем скотч. Голоса нет, только машинка и вода.</p><p><b>Чем кончается.</b> Текст: «Вложили столько, продали на столько дороже. Наши 2%».</p><p class="src">Приём: полкапота, 7,3 млн</p></div></details><details><summary><span class="hk"><small>Доверие</small>«Отец не знает, зачем мы приехали»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Настоящий покупатель дарит машину отцу. Вы стоите в стороне.</p><p><b>Чем кончается.</b> Одна фраза: «Машины меняются, отец один». Выкладываем, только если отец согласен.</p><p class="src">Приём: подарил деду, 21,6 млн</p></div></details><details><summary><span class="hk"><small>Доверие</small>«Три машины, которые я себе не возьму»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Три машины и по одной причине: запчасти, мотор, трудно продать потом.</p><p><b>Чем кончается.</b> «Есть такая? Расскажи, я ошибся?» Хозяев не высмеиваем.</p><p class="src">Приём: подбор авто, 19 тысяч лайков</p></div></details><details><summary><span class="hk"><small>Выкуп</small>«Есть одна из этих пяти? Заберу сегодня»</span><span class="pm"></span></summary><div class="ab"><p><b>В кадре.</b> Идёте по площадке, на каждый шаг модель и вилка цены. Почему берёте именно их.</p><p><b>Чем кончается.</b> «Фото, пробег, город в WhatsApp. Отвечу цифрой». Говорим, только если так и есть.</p><p class="src">Приём: «Какие продаются быстрее», 1,4 млн</p></div></details></div><div class="cards one rv"><div class="card ink"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></div><div><b>Начать с 2, 3 и 4</b><span>Не нужно ждать случая. Один двигает застрявшую машину, второй выкуп, третий приводит новых людей.</span></div></div></div><p class="note rv">Правила на все: первая фраза до 12 слов и текстом на экране, главная цифра в конце, 20–50 секунд, без музыки, в подписи цена и город.</p><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>15 / 23</span></div></section>
+<section class="pg light" id="funnel"><div class="eyebrow rv">Воронка</div><h2 class="rv">От ролика до сделки</h2><p class="lead rv">Сейчас выходит около 16 роликов в неделю, почти все одного вида. Предлагаем 13, но у каждого своя работа.</p><div class="twrap rv"><table class="t resp"><thead><tr><th>Ступень</th><th>В неделю</th><th>Что снимаем</th><th>Куда ведёт</th></tr></thead><tbody><tr><td data-l="Ступень">Приводит новых</td><td data-l="В неделю">3</td><td data-l="Что снимаем">Глаза закрыты, торг по телефону, «пятьсот тысяч»</td><td data-l="Куда ведёт">Подписка</td></tr><tr><td data-l="Ступень">Греет</td><td data-l="В неделю">3</td><td data-l="Что снимаем">«Ругаю машину», «сколько заработал», «что делаю не так»</td><td data-l="Куда ведёт">Telegram-канал</td></tr><tr><td data-l="Ступень">Продаёт</td><td data-l="В неделю">5</td><td data-l="Что снимаем">Машина в наличии с полной подписью</td><td data-l="Куда ведёт">Карточка на сайте, WhatsApp</td></tr><tr><td data-l="Ступень">Выкуп</td><td data-l="В неделю">2</td><td data-l="Что снимаем">«Считаем вслух», «заберу сегодня»</td><td data-l="Куда ведёт">Форма «Продать машину»</td></tr></tbody></table></div><div class="flow rv"><div class="step"><i>1</i><div><b>Ролик</b><span>В конце кодовое слово: «напиши GLC».</span></div></div><div class="step"><i>2</i><div><b>Ответ сразу</b><span>ИИ-администратор присылает цену, город и карточку.</span></div></div><div class="step"><i>3</i><div><b>Запись</b><span>Человек сам выбирает время осмотра.</span></div></div><div class="step"><i>4</i><div><b>Показ и сделка</b><span>Менеджер отмечает, откуда пришёл покупатель.</span></div></div><div class="step"><i>5</i><div><b>После</b><span>Через день вопрос «всё ли хорошо с машиной?» и просьба об отзыве на картах.</span></div></div></div><div class="cards one rv"><div class="card ink"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></div><div><b>Зачем кодовое слово</b><span>Только так видно, какой ролик продал машину, а какой просто собрал лайки.</span></div></div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>16 / 23</span></div></section>
+<section class="pg dark" id="partners"><div class="eyebrow rv">Партнёры</div><h2 class="rv">Мойка, шиномонтаж, детейлинг, СТО</h2><p class="lead rv">Вы сами вышли из мойки и шиномонтажа. Там каждый день слышат «хочу продать машину» раньше, чем она попадёт на Авито. Готового примера такой сети мы не нашли, поэтому начинаем с 5–10 точек на один месяц.</p><div class="stk rv"><div class="qrc" id="qr-st"></div><div><b>Продать машину?</b><span>Наведите камеру. Фото, пробег, цена, и вам ответят в WhatsApp</span><i>LUX AUTO · код BL-01</i></div></div><p class="cb-note rv" style="margin-top:10px">Так выглядит наклейка. Код рабочий, можно навести камеру.</p><a class="cta rv" href="https://m78-sites.github.io/lux-auto-demo/partner.html" target="_blank" rel="noopener"><span>Кабинет партнёра: статусы, выплаты, визитка</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><div class="acc rv"><details><summary>1. «Продать машину»: мойки, шиномонтажи, СТО<span class="pm"></span></summary><div class="ab"><p><b>Вы:</b> даёте наклейку с кодом этой точки, отвечаете за час, платите в день покупки.</p><p><b>Они:</b> клеят её у кассы. Если клиент говорит «хочу продать», показывают на код.</p><p><b>Деньги:</b> только за купленную машину. Предлагаем 5 000 ₽ до миллиона, 10 000 ₽ до 2,5 млн, 20 000 ₽ дороже. Вы и сейчас платите 5–50 тысяч, просто теперь это поток.</p><p><b>Печатаем:</b> наклейку на плёнке, карточку мастеру, табличку на стойку.</p></div></details><details><summary>2. «Готовим ваши машины»: детейлинг и мойка с химчисткой<span class="pm"></span></summary><div class="ab"><p><b>Вы:</b> обещаете объём, например от 15 машин в месяц, привозите в пустые часы, платите раз в неделю.</p><p><b>Они:</b> мойка, химчистка, лёгкая полировка за 1–2 дня и фото сразу в карточку машины.</p><p><b>Деньги:</b> их прайс минус 20–30% за постоянный поток.</p><p><b>Печатаем:</b> ценник под стекло «Подготовлено: название».</p></div></details><details><summary>3. «Ключи и подарок»: все четверо<span class="pm"></span></summary><div class="ab"><p><b>Вы:</b> вместе с ключами даёте покупателю карту: мойка, диагностика, смена шин.</p><p><b>Они:</b> первую услугу делают бесплатно и получают человека, который только что купил машину.</p><p><b>Деньги:</b> друг другу не платите. Подарок до 4 000 ₽.</p><p><b>Печатаем:</b> карту размером с визитку, наклейку «Здесь принимают карту LUX AUTO».</p></div></details><details><summary>Как считаем, чтобы не спорить<span class="pm"></span></summary><div class="ab"><ul><li>У каждой точки свой код</li><li>Хозяин машины сам отправляет заявку, мастер чужие номера не собирает</li><li>Мастер видит статус: «получили, смотрим, купили, выплатили»</li><li>Платим в день сделки. Задержка убивает такую сеть быстрее всего</li><li>Сумма твёрдая, не процент. Договор покажите бухгалтеру</li></ul></div></details><details><summary>Как рекламируем друг друга<span class="pm"></span></summary><div class="ab"><p>Вы о них: имя в карточке машины, карта покупателю, рассказ менеджера при выдаче. Они о вас: наклейка, карточка мастера, визитки на стойке. Всё это на стене и в руках, без лишних бумаг. Взаимные посты в соцсетях не делаем: это уже реклама с маркировкой и штрафами.</p></div></details></div><div class="copybox rv"><div class="cb-head"><div><small>Сообщение хозяину мойки</small><b>Можно отправить сегодня</b></div><button class="copy-btn" type="button" data-copy="cp22"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button></div><div class="cb-text" id="cp22">Ассаламу алейкум! Это LUX AUTO, авто с пробегом.
+
+Есть простое дело. Вешаем у вас наклейку «Продать машину» с вашим кодом. Клиент наводит камеру и сам присылает фото.
+
+Купили машину – вам 5 000, 10 000 или 20 000 ₽ в тот же день, зависит от цены. От вас больше ничего не нужно.
+
+Можно заехать на пять минут и показать?</div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>17 / 23</span></div></section>
+<section class="pg light" id="import"><div class="eyebrow rv">Под заказ</div><h2 class="rv">Машины из-за границы: считаем честно</h2><p class="lead rv">Проверили ставки на 17 декабря 2026. Если коротко: самому возить на продажу сейчас невыгодно. Выгодно приводить клиента тому, кто возит.</p><div class="twrap rv"><table class="t resp"><thead><tr><th>Машина</th><th>Под ключ до Махачкалы</th><th>В России</th><th>Итог</th></tr></thead><tbody><tr><td data-l="Машина">Kia K5 2022, Корея, клиент для себя</td><td data-l="Под ключ до Махачкалы">2,42 млн</td><td data-l="В России">2,59 млн</td><td data-l="Итог"><b class="ok">дешевле на 170 тыс.</b></td></tr><tr><td data-l="Машина">Та же K5 на продажу</td><td data-l="Под ключ до Махачкалы">3,82–4,01 млн</td><td data-l="В России">2,59 млн</td><td data-l="Итог"><b class="bad">минус 1,2–1,4 млн</b></td></tr><tr><td data-l="Машина">Geely Monjaro 2024, Китай</td><td data-l="Под ключ до Махачкалы">3,36 млн</td><td data-l="В России">3,1–3,5 млн</td><td data-l="Итог">ноль</td></tr><tr><td data-l="Машина">Camry гибрид 2026, Китай</td><td data-l="Под ключ до Махачкалы">4,83–5,46 млн</td><td data-l="В России">от 4,88 млн</td><td data-l="Итог">ноль или минус</td></tr><tr><td data-l="Машина">G63 2022, ОАЭ</td><td data-l="Под ключ до Махачкалы">22,3 млн</td><td data-l="В России">17,3–21,6 млн</td><td data-l="Итог"><b class="bad">минус</b></td></tr></tbody></table></div><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-wallet"/></svg></div><div><b>Почему так: утильсбор</b><span>Для себя, до 160 л.с.: 3 400 или 5 200 ₽. На продажу та же машина: 800 800 ₽ новая и 1 408 800 ₽ старше трёх лет. С 1 января 2027 ещё плюс 10%.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div><div><b>Обойти не выйдет</b><span>Машину, ввезённую «для себя», год нельзя продать без доплаты. Взыскать могут и с покупателя, а он придёт к вам.</span></div></div></div><div class="label rv">Что предлагаем</div><div class="flow rv"><div class="step"><i>1</i><div><b>Клиент выбирает у вас</b><span>Машину до 160 л.с.: K5, Sonata, Elantra, K3, Tiggo 7. Полная сумма сразу.</span></div></div><div class="step"><i>2</i><div><b>Договор с импортёром</b><span>Деньги клиент платит ему и таможне, не вам. Машина оформляется на клиента.</span></div></div><div class="step"><i>3</i><div><b>Вы получаете твёрдую сумму</b><span>За клиента, осмотр и выдачу. Ориентир не меньше ваших 2%, это около 48 тысяч с машины за 2,4 млн. Своих денег не вкладываете.</span></div></div><div class="step"><i>4</i><div><b>Проба</b><span>Один или два импортёра, 5–10 заявок, два месяца. Потом смотрим, что вышло.</span></div></div></div><div class="acc rv"><details><summary>По странам, коротко<span class="pm"></span></summary><div class="ab"><ul><li><b>Корея</b>: лучший вариант для клиента «для себя», мотор до 2.0 без турбины</li><li><b>Китай</b>: разницы почти нет. Проверять русское меню: суд уже вернул покупателю деньги из-за китайского</li><li><b>Кыргызстан</b>: выгода держится на заниженной цене в документах. Правило хотят закрыть в 2027, строить на нём дело опасно</li><li><b>Казахстан</b>: машины местной сборки 2024–2026 попадают под доначисления в миллионы. Без проверки не брать</li><li><b>Узбекистан</b>: надёжных цифр мы не нашли</li><li><b>ОАЭ</b>: почти всё мощнее 160 л.с., утильсбор съедает разницу</li></ul></div></details><details><summary>Проверка ввозной машины на всех трёх площадках<span class="pm"></span></summary><div class="ab"><ul><li>ТПО или ГТД: дата и на кого</li><li>Сумма утильсбора. 3 400 или 5 200 ₽, значит льгота, считаем 12 месяцев</li><li>Электронный ПТС: статус «действующий»</li><li>Мощность в документах совпадает с машиной</li><li>Стояла ли на учёте на том, кто ввёз</li><li>Розыск и залог по VIN</li></ul><p>Система не даст выставить ввозную машину, пока эти поля пустые. У вас об этом часто спрашивают, а у соседей ответа нет.</p></div></details></div><p class="note rv">Расчёт примерный, цены из объявлений. До первой сделки договор смотрит юрист, налоги бухгалтер. Рассрочку и лизинг под процент, которые предлагают импортёры, не берём.</p><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>18 / 23</span></div></section>
+<section class="pg dark" id="ads"><div class="eyebrow rv">Реклама</div><h2 class="rv">Где покупать заявки в январе</h2><p class="lead rv">Начинаем там, где человек уже ищет машину. Бюджет пробный, на месяц. Можно не тратить ничего: ролики, партнёры и канал работают без рекламы.</p><div class="twrap rv"><table class="t sum"><thead><tr><th>Где</th><th>Проба</th><th>Если пойдёт</th></tr></thead><tbody><tr><td data-l="Где">Авито</td><td data-l="Проба">10 000 ₽</td><td data-l="Если пойдёт">25 000 ₽</td></tr><tr><td data-l="Где">Дром</td><td data-l="Проба">2 600 ₽</td><td data-l="Если пойдёт">6 500 ₽</td></tr><tr><td data-l="Где">Яндекс Директ, с НДС</td><td data-l="Проба">34 160 ₽</td><td data-l="Если пойдёт">73 200 ₽</td></tr><tr><td data-l="Где">VK Реклама, с НДС</td><td data-l="Проба">нет</td><td data-l="Если пойдёт">30 500 ₽</td></tr><tr><td data-l="Где">Посты в местном канале MAX</td><td data-l="Проба">3 800 ₽</td><td data-l="Если пойдёт">5 700 ₽</td></tr><tr><td data-l="Где"><b>Всего</b></td><td data-l="Проба"><b>50 560 ₽</b></td><td data-l="Если пойдёт"><b>140 900 ₽</b></td></tr></tbody></table></div><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></div><div><b>С чего начать</b><span>Авито и Дром, 12 600 ₽ на месяц. Одна карточка из магазина уходит туда файлом.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></div><div><b>Ориентир по цене заявки</b><span>По машинам с пробегом в Директе 1 500–3 000 ₽. Это чужие кампании из других регионов, ваши цифры узнаем на пробе.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg></div><div><b>Instagram* и Telegram</b><span>Здесь работаем без платного таргета: ваши ролики, совместные с площадками, канал и сеть партнёров. Почему так, расскажу при встрече.</span></div></div></div><p class="note rv">Сумма Авито предварительная: точный тариф для Дагестана виден только в вашем кабинете. Число заявок заранее не обещаем.</p><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>19 / 23</span></div></section>
+<section class="pg light" id="extra"><div class="eyebrow rv">Идеи</div><h2 class="rv">Чего нет у соседей</h2><p class="lead rv">Можно включать по одной, когда основное заработает.</p><div class="list rv"><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg></div><div><b>«Сколько стоит моя машина сейчас»</b><span>Раз в полгода прошлым покупателям приходит цена их машины и предложение обменять. Они вам уже доверяют.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></div><div><b>QR на лобовом стекле</b><span>Человек гуляет по площадке вечером, наводит камеру: цена, минусы, схема кузова. Вы видите, на какую смотрят чаще.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-video"/></svg></div><div><b>Показ по видео</b><span>Покупатель из Тюмени смотрит машину по видеозвонку. Доставку вас уже спрашивали.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></div><div><b>Паспорт машины</b><span>После продажи покупатель получает страницу: что чинили, что крашено, когда менять масло. При перепродаже она возвращает его к вам.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></div><div><b>Лист ожидания для выкупа</b><span>Камри до 2,9 млн ждут 14 человек, значит, её и надо искать. Покупаете то, что уже почти продано.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></div><div><b>Отзывы после выдачи</b><span>Через день вопрос «всё хорошо?». Доволен, ссылка на карты. Недоволен, сообщение сразу вам.</span></div></div><div class="row top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></div><div><b>Четвёртая площадка по стандарту</b><span>Когда три работают по одной системе, новую открывает партнёр под вашим именем. Вы видите её на том же экране.</span></div></div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>20 / 23</span></div></section>
+<section class="pg dark" id="time"><div class="eyebrow rv">Сроки</div><h2 class="rv">Когда всё заработает</h2><p class="lead rv">Ориентир. Считаем с дня, когда есть доступы и список машин.</p><div class="tl rv"><div class="tl-item"><div class="w">Сегодня</div><div><b>Порядок в профилях</b><span>Аватарки, шапки, ссылки, закреп, ответ в 2ГИС. Всё готово в этом документе.</span></div></div><div class="tl-item"><div class="w">Неделя 1</div><div><b>Карты и канал</b><span>Хасавюрт на картах, одно имя на трёх точках, Telegram-канал, первые три ролика.</span></div></div><div class="tl-item"><div class="w">Недели 2–3</div><div><b>Магазин и кабинеты</b><span>Ваши машины внутри, менеджеры пробуют. Начинаем с одной площадки.</span></div></div><div class="tl-item"><div class="w">Неделя 4</div><div><b>ИИ-администратор</b><span>Отвечает с проверкой менеджера.</span></div></div><div class="tl-item"><div class="w">Месяц 2</div><div><b>Партнёры и три площадки</b><span>Наклейки в 5–10 точках, все три площадки в системе, первые выводы по цифрам.</span></div></div></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>21 / 23</span></div></section>
+<section class="pg light" id="cost"><div class="eyebrow rv">Расходы</div><h2 class="rv">Сколько вы будете платить</h2><p class="lead rv">Нашу работу делаем для вас бесплатно. Платите только за сервисы, напрямую им, со своего счёта. Цены проверены 17 декабря 2026.</p><div class="svc rv"><div class="svc-head"><div><small>В месяц</small><span class="svc-total" id="c-total"></span></div><div style="text-align:right"><small>Работа М78</small><span class="svc-total">0 ₽</span></div></div><div class="svc-body">
+<div class="rg"><span>Переписок с администратором в месяц</span><b id="c-n"></b><input type="range" min="500" max="6000" step="100" value="1000" id="c-r" aria-label="Переписок в месяц"></div><div id="c-lines"></div></div></div><div class="label rv">Один раз</div><div class="twrap rv"><table class="t sum"><thead><tr><th>Что</th><th>Сколько</th></tr></thead><tbody><tr><td data-l="Что">Домен .ru, первый год</td><td data-l="Сколько">199 ₽</td></tr><tr><td data-l="Что">100 наклеек с QR на плёнке</td><td data-l="Сколько">4 500 ₽</td></tr><tr><td data-l="Что">1 000 визиток, Махачкала</td><td data-l="Сколько">3 478 ₽</td></tr><tr><td data-l="Что"><b>Всего</b></td><td data-l="Сколько"><b>8 177 ₽</b></td></tr></tbody></table></div><div class="acc rv"><details><summary>Что входит в эти строки<span class="pm"></span></summary><div class="ab"><ul><li><b>Хостинг</b>: место, где живёт магазин. 590 ₽ в месяц при оплате за год, сразу 7 080 ₽</li><li><b>Домен</b>: адрес сайта, со второго года 420 ₽ в год</li><li><b>Мост для Telegram</b>: небольшой сервер, чтобы бот не зависел от перебоев</li><li><b>WhatsApp</b>: подключение отдельного номера для администратора. Ваш личный к боту не подключаем: WhatsApp может ограничить номер, где отвечает программа</li><li><b>Нейросеть</b>: российская, оплата рублями, 4,40 ₽ за переписку из 12 сообщений</li><li><b>Проверка машин</b>: 10 отчётов по истории в месяц</li></ul></div></details><details><summary>Чего здесь нет<span class="pm"></span></summary><div class="ab"><ul><li>Реклама: по желанию, смета выше</li><li>Вознаграждение партнёрам: только за купленную машину</li><li>Камеры на площадках: если захотите</li><li>Сим-карта для номера администратора</li></ul></div></details><details><summary>Можно ли дешевле<span class="pm"></span></summary><div class="ab"><p>Да. Без ИИ-администратора магазин и кабинеты стоят 625 ₽ в месяц: хостинг и домен. Начать можно с этого.</p></div></details></div><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>22 / 23</span></div></section>
+<section class="pg dark" id="next"><div class="eyebrow rv">Следующий шаг</div><h2 class="rv">Начнём</h2><p class="lead rv">Встретимся в Махачкале, покажу всё с телефона за 15 минут. Для старта понадобится немного.</p><ul class="ul rv"><li>Кто главный на каждой площадке и его номер</li><li>Список машин: можно просто фото, остальное внесём вместе</li><li>Как оформлен бизнес: ИП или ООО. От этого зависят договоры с мойками и MAX</li><li>Доступ к карточкам на Яндекс Картах и в 2ГИС</li><li>Отдельный номер для администратора</li></ul><div class="label rv">Связаться</div><a class="contact rv" href="https://wa.me/79289217878" target="_blank" rel="noopener"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></div><div><small>WhatsApp</small><b>+7 928 921 78 78</b></div><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="contact rv" href="https://t.me/Labazan78" target="_blank" rel="noopener"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg></div><div><small>Telegram</small><b>@Labazan78</b></div><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><svg class="endmark" viewBox="0 0 1708 720" role="img" aria-label="M78"><use href="#m78"/></svg><p class="fn">* Instagram принадлежит компании Meta Platforms Inc., которая признана экстремистской организацией, её деятельность запрещена на территории Российской Федерации.</p><div class="pgfoot"><svg viewBox="0 0 1708 720" aria-hidden="true"><use href="#m78"/></svg><span>23 / 23</span></div></section>
+</main><div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>//---------------------------------------------------------------------
+//
+// QR Code Generator for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+//
+// The word 'QR Code' is registered trademark of
+// DENSO WAVE INCORPORATED
+//  http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+
+var qrcode = function() {
+
+  //---------------------------------------------------------------------
+  // qrcode
+  //---------------------------------------------------------------------
+
+  /**
+   * qrcode
+   * @param typeNumber 1 to 40
+   * @param errorCorrectionLevel 'L','M','Q','H'
+   */
+  var qrcode = function(typeNumber, errorCorrectionLevel) {
+
+    var PAD0 = 0xEC;
+    var PAD1 = 0x11;
+
+    var _typeNumber = typeNumber;
+    var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+    var _modules = null;
+    var _moduleCount = 0;
+    var _dataCache = null;
+    var _dataList = [];
+
+    var _this = {};
+
+    var makeImpl = function(test, maskPattern) {
+
+      _moduleCount = _typeNumber * 4 + 17;
+      _modules = function(moduleCount) {
+        var modules = new Array(moduleCount);
+        for (var row = 0; row < moduleCount; row += 1) {
+          modules[row] = new Array(moduleCount);
+          for (var col = 0; col < moduleCount; col += 1) {
+            modules[row][col] = null;
+          }
+        }
+        return modules;
+      }(_moduleCount);
+
+      setupPositionProbePattern(0, 0);
+      setupPositionProbePattern(_moduleCount - 7, 0);
+      setupPositionProbePattern(0, _moduleCount - 7);
+      setupPositionAdjustPattern();
+      setupTimingPattern();
+      setupTypeInfo(test, maskPattern);
+
+      if (_typeNumber >= 7) {
+        setupTypeNumber(test);
+      }
+
+      if (_dataCache == null) {
+        _dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+      }
+
+      mapData(_dataCache, maskPattern);
+    };
+
+    var setupPositionProbePattern = function(row, col) {
+
+      for (var r = -1; r <= 7; r += 1) {
+
+        if (row + r <= -1 || _moduleCount <= row + r) continue;
+
+        for (var c = -1; c <= 7; c += 1) {
+
+          if (col + c <= -1 || _moduleCount <= col + c) continue;
+
+          if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+              || (0 <= c && c <= 6 && (r == 0 || r == 6) )
+              || (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+            _modules[row + r][col + c] = true;
+          } else {
+            _modules[row + r][col + c] = false;
+          }
+        }
+      }
+    };
+
+    var getBestMaskPattern = function() {
+
+      var minLostPoint = 0;
+      var pattern = 0;
+
+      for (var i = 0; i < 8; i += 1) {
+
+        makeImpl(true, i);
+
+        var lostPoint = QRUtil.getLostPoint(_this);
+
+        if (i == 0 || minLostPoint > lostPoint) {
+          minLostPoint = lostPoint;
+          pattern = i;
+        }
+      }
+
+      return pattern;
+    };
+
+    var setupTimingPattern = function() {
+
+      for (var r = 8; r < _moduleCount - 8; r += 1) {
+        if (_modules[r][6] != null) {
+          continue;
+        }
+        _modules[r][6] = (r % 2 == 0);
+      }
+
+      for (var c = 8; c < _moduleCount - 8; c += 1) {
+        if (_modules[6][c] != null) {
+          continue;
+        }
+        _modules[6][c] = (c % 2 == 0);
+      }
+    };
+
+    var setupPositionAdjustPattern = function() {
+
+      var pos = QRUtil.getPatternPosition(_typeNumber);
+
+      for (var i = 0; i < pos.length; i += 1) {
+
+        for (var j = 0; j < pos.length; j += 1) {
+
+          var row = pos[i];
+          var col = pos[j];
+
+          if (_modules[row][col] != null) {
+            continue;
+          }
+
+          for (var r = -2; r <= 2; r += 1) {
+
+            for (var c = -2; c <= 2; c += 1) {
+
+              if (r == -2 || r == 2 || c == -2 || c == 2
+                  || (r == 0 && c == 0) ) {
+                _modules[row + r][col + c] = true;
+              } else {
+                _modules[row + r][col + c] = false;
+              }
+            }
+          }
+        }
+      }
+    };
+
+    var setupTypeNumber = function(test) {
+
+      var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+      }
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+      }
+    };
+
+    var setupTypeInfo = function(test, maskPattern) {
+
+      var data = (_errorCorrectionLevel << 3) | maskPattern;
+      var bits = QRUtil.getBCHTypeInfo(data);
+
+      // vertical
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 6) {
+          _modules[i][8] = mod;
+        } else if (i < 8) {
+          _modules[i + 1][8] = mod;
+        } else {
+          _modules[_moduleCount - 15 + i][8] = mod;
+        }
+      }
+
+      // horizontal
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 8) {
+          _modules[8][_moduleCount - i - 1] = mod;
+        } else if (i < 9) {
+          _modules[8][15 - i - 1 + 1] = mod;
+        } else {
+          _modules[8][15 - i - 1] = mod;
+        }
+      }
+
+      // fixed module
+      _modules[_moduleCount - 8][8] = (!test);
+    };
+
+    var mapData = function(data, maskPattern) {
+
+      var inc = -1;
+      var row = _moduleCount - 1;
+      var bitIndex = 7;
+      var byteIndex = 0;
+      var maskFunc = QRUtil.getMaskFunction(maskPattern);
+
+      for (var col = _moduleCount - 1; col > 0; col -= 2) {
+
+        if (col == 6) col -= 1;
+
+        while (true) {
+
+          for (var c = 0; c < 2; c += 1) {
+
+            if (_modules[row][col - c] == null) {
+
+              var dark = false;
+
+              if (byteIndex < data.length) {
+                dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+              }
+
+              var mask = maskFunc(row, col - c);
+
+              if (mask) {
+                dark = !dark;
+              }
+
+              _modules[row][col - c] = dark;
+              bitIndex -= 1;
+
+              if (bitIndex == -1) {
+                byteIndex += 1;
+                bitIndex = 7;
+              }
+            }
+          }
+
+          row += inc;
+
+          if (row < 0 || _moduleCount <= row) {
+            row -= inc;
+            inc = -inc;
+            break;
+          }
+        }
+      }
+    };
+
+    var createBytes = function(buffer, rsBlocks) {
+
+      var offset = 0;
+
+      var maxDcCount = 0;
+      var maxEcCount = 0;
+
+      var dcdata = new Array(rsBlocks.length);
+      var ecdata = new Array(rsBlocks.length);
+
+      for (var r = 0; r < rsBlocks.length; r += 1) {
+
+        var dcCount = rsBlocks[r].dataCount;
+        var ecCount = rsBlocks[r].totalCount - dcCount;
+
+        maxDcCount = Math.max(maxDcCount, dcCount);
+        maxEcCount = Math.max(maxEcCount, ecCount);
+
+        dcdata[r] = new Array(dcCount);
+
+        for (var i = 0; i < dcdata[r].length; i += 1) {
+          dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+        }
+        offset += dcCount;
+
+        var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+        var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+        var modPoly = rawPoly.mod(rsPoly);
+        ecdata[r] = new Array(rsPoly.getLength() - 1);
+        for (var i = 0; i < ecdata[r].length; i += 1) {
+          var modIndex = i + modPoly.getLength() - ecdata[r].length;
+          ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+        }
+      }
+
+      var totalCodeCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalCodeCount += rsBlocks[i].totalCount;
+      }
+
+      var data = new Array(totalCodeCount);
+      var index = 0;
+
+      for (var i = 0; i < maxDcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < dcdata[r].length) {
+            data[index] = dcdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      for (var i = 0; i < maxEcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < ecdata[r].length) {
+            data[index] = ecdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      return data;
+    };
+
+    var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+
+      var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+
+      var buffer = qrBitBuffer();
+
+      for (var i = 0; i < dataList.length; i += 1) {
+        var data = dataList[i];
+        buffer.put(data.getMode(), 4);
+        buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+        data.write(buffer);
+      }
+
+      // calc num max data.
+      var totalDataCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalDataCount += rsBlocks[i].dataCount;
+      }
+
+      if (buffer.getLengthInBits() > totalDataCount * 8) {
+        throw 'code length overflow. ('
+          + buffer.getLengthInBits()
+          + '>'
+          + totalDataCount * 8
+          + ')';
+      }
+
+      // end code
+      if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+        buffer.put(0, 4);
+      }
+
+      // padding
+      while (buffer.getLengthInBits() % 8 != 0) {
+        buffer.putBit(false);
+      }
+
+      // padding
+      while (true) {
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD0, 8);
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD1, 8);
+      }
+
+      return createBytes(buffer, rsBlocks);
+    };
+
+    _this.addData = function(data, mode) {
+
+      mode = mode || 'Byte';
+
+      var newData = null;
+
+      switch(mode) {
+      case 'Numeric' :
+        newData = qrNumber(data);
+        break;
+      case 'Alphanumeric' :
+        newData = qrAlphaNum(data);
+        break;
+      case 'Byte' :
+        newData = qr8BitByte(data);
+        break;
+      case 'Kanji' :
+        newData = qrKanji(data);
+        break;
+      default :
+        throw 'mode:' + mode;
+      }
+
+      _dataList.push(newData);
+      _dataCache = null;
+    };
+
+    _this.isDark = function(row, col) {
+      if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+        throw row + ',' + col;
+      }
+      return _modules[row][col];
+    };
+
+    _this.getModuleCount = function() {
+      return _moduleCount;
+    };
+
+    _this.make = function() {
+      if (_typeNumber < 1) {
+        var typeNumber = 1;
+
+        for (; typeNumber < 40; typeNumber++) {
+          var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+          var buffer = qrBitBuffer();
+
+          for (var i = 0; i < _dataList.length; i++) {
+            var data = _dataList[i];
+            buffer.put(data.getMode(), 4);
+            buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+            data.write(buffer);
+          }
+
+          var totalDataCount = 0;
+          for (var i = 0; i < rsBlocks.length; i++) {
+            totalDataCount += rsBlocks[i].dataCount;
+          }
+
+          if (buffer.getLengthInBits() <= totalDataCount * 8) {
+            break;
+          }
+        }
+
+        _typeNumber = typeNumber;
+      }
+
+      makeImpl(false, getBestMaskPattern() );
+    };
+
+    _this.createTableTag = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var qrHtml = '';
+
+      qrHtml += '<table style="';
+      qrHtml += ' border-width: 0px; border-style: none;';
+      qrHtml += ' border-collapse: collapse;';
+      qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+      qrHtml += '">';
+      qrHtml += '<tbody>';
+
+      for (var r = 0; r < _this.getModuleCount(); r += 1) {
+
+        qrHtml += '<tr>';
+
+        for (var c = 0; c < _this.getModuleCount(); c += 1) {
+          qrHtml += '<td style="';
+          qrHtml += ' border-width: 0px; border-style: none;';
+          qrHtml += ' border-collapse: collapse;';
+          qrHtml += ' padding: 0px; margin: 0px;';
+          qrHtml += ' width: ' + cellSize + 'px;';
+          qrHtml += ' height: ' + cellSize + 'px;';
+          qrHtml += ' background-color: ';
+          qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+          qrHtml += ';';
+          qrHtml += '"/>';
+        }
+
+        qrHtml += '</tr>';
+      }
+
+      qrHtml += '</tbody>';
+      qrHtml += '</table>';
+
+      return qrHtml;
+    };
+
+    _this.createSvgTag = function(cellSize, margin, alt, title) {
+
+      var opts = {};
+      if (typeof arguments[0] == 'object') {
+        // Called by options.
+        opts = arguments[0];
+        // overwrite cellSize and margin.
+        cellSize = opts.cellSize;
+        margin = opts.margin;
+        alt = opts.alt;
+        title = opts.title;
+      }
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      // Compose alt property surrogate
+      alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+      alt.text = alt.text || null;
+      alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+
+      // Compose title property surrogate
+      title = (typeof title === 'string') ? {text: title} : title || {};
+      title.text = title.text || null;
+      title.id = (title.text) ? title.id || 'qrcode-title' : null;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var c, mc, r, mr, qrSvg='', rect;
+
+      rect = 'l' + cellSize + ',0 0,' + cellSize +
+        ' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+
+      qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+      qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+      qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+      qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+      qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+          escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+      qrSvg += '>';
+      qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+          escapeXml(title.text) + '</title>' : '';
+      qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+          escapeXml(alt.text) + '</description>' : '';
+      qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+      qrSvg += '<path d="';
+
+      for (r = 0; r < _this.getModuleCount(); r += 1) {
+        mr = r * cellSize + margin;
+        for (c = 0; c < _this.getModuleCount(); c += 1) {
+          if (_this.isDark(r, c) ) {
+            mc = c*cellSize+margin;
+            qrSvg += 'M' + mc + ',' + mr + rect;
+          }
+        }
+      }
+
+      qrSvg += '" stroke="transparent" fill="black"/>';
+      qrSvg += '</svg>';
+
+      return qrSvg;
+    };
+
+    _this.createDataURL = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      return createDataURL(size, size, function(x, y) {
+        if (min <= x && x < max && min <= y && y < max) {
+          var c = Math.floor( (x - min) / cellSize);
+          var r = Math.floor( (y - min) / cellSize);
+          return _this.isDark(r, c)? 0 : 1;
+        } else {
+          return 1;
+        }
+      } );
+    };
+
+    _this.createImgTag = function(cellSize, margin, alt) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+
+      var img = '';
+      img += '<img';
+      img += '\u0020src="';
+      img += _this.createDataURL(cellSize, margin);
+      img += '"';
+      img += '\u0020width="';
+      img += size;
+      img += '"';
+      img += '\u0020height="';
+      img += size;
+      img += '"';
+      if (alt) {
+        img += '\u0020alt="';
+        img += escapeXml(alt);
+        img += '"';
+      }
+      img += '/>';
+
+      return img;
+    };
+
+    var escapeXml = function(s) {
+      var escaped = '';
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charAt(i);
+        switch(c) {
+        case '<': escaped += '&lt;'; break;
+        case '>': escaped += '&gt;'; break;
+        case '&': escaped += '&amp;'; break;
+        case '"': escaped += '&quot;'; break;
+        default : escaped += c; break;
+        }
+      }
+      return escaped;
+    };
+
+    var _createHalfASCII = function(margin) {
+      var cellSize = 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r1, r2, p;
+
+      var blocks = {
+        '██': '█',
+        '█ ': '▀',
+        ' █': '▄',
+        '  ': ' '
+      };
+
+      var blocksLastLineNoMargin = {
+        '██': '▀',
+        '█ ': '▀',
+        ' █': ' ',
+        '  ': ' '
+      };
+
+      var ascii = '';
+      for (y = 0; y < size; y += 2) {
+        r1 = Math.floor((y - min) / cellSize);
+        r2 = Math.floor((y + 1 - min) / cellSize);
+        for (x = 0; x < size; x += 1) {
+          p = '█';
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+            p = ' ';
+          }
+
+          if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+            p += ' ';
+          }
+          else {
+            p += '█';
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+        }
+
+        ascii += '\n';
+      }
+
+      if (size % 2 && margin > 0) {
+        return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.createASCII = function(cellSize, margin) {
+      cellSize = cellSize || 1;
+
+      if (cellSize < 2) {
+        return _createHalfASCII(margin);
+      }
+
+      cellSize -= 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r, p;
+
+      var white = Array(cellSize+1).join('██');
+      var black = Array(cellSize+1).join('  ');
+
+      var ascii = '';
+      var line = '';
+      for (y = 0; y < size; y += 1) {
+        r = Math.floor( (y - min) / cellSize);
+        line = '';
+        for (x = 0; x < size; x += 1) {
+          p = 1;
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+            p = 0;
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          line += p ? white : black;
+        }
+
+        for (r = 0; r < cellSize; r += 1) {
+          ascii += line + '\n';
+        }
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.renderTo2dContext = function(context, cellSize) {
+      cellSize = cellSize || 2;
+      var length = _this.getModuleCount();
+      for (var row = 0; row < length; row++) {
+        for (var col = 0; col < length; col++) {
+          context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+          context.fillRect(col * cellSize, row * cellSize, cellSize, cellSize);
+        }
+      }
+    }
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrcode.stringToBytes
+  //---------------------------------------------------------------------
+
+  qrcode.stringToBytesFuncs = {
+    'default' : function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        bytes.push(c & 0xff);
+      }
+      return bytes;
+    }
+  };
+
+  qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+
+  //---------------------------------------------------------------------
+  // qrcode.createStringToBytes
+  //---------------------------------------------------------------------
+
+  /**
+   * @param unicodeData base64 string of byte array.
+   * [16bit Unicode],[16bit Bytes], ...
+   * @param numChars
+   */
+  qrcode.createStringToBytes = function(unicodeData, numChars) {
+
+    // create conversion map.
+
+    var unicodeMap = function() {
+
+      var bin = base64DecodeInputStream(unicodeData);
+      var read = function() {
+        var b = bin.read();
+        if (b == -1) throw 'eof';
+        return b;
+      };
+
+      var count = 0;
+      var unicodeMap = {};
+      while (true) {
+        var b0 = bin.read();
+        if (b0 == -1) break;
+        var b1 = read();
+        var b2 = read();
+        var b3 = read();
+        var k = String.fromCharCode( (b0 << 8) | b1);
+        var v = (b2 << 8) | b3;
+        unicodeMap[k] = v;
+        count += 1;
+      }
+      if (count != numChars) {
+        throw count + ' != ' + numChars;
+      }
+
+      return unicodeMap;
+    }();
+
+    var unknownChar = '?'.charCodeAt(0);
+
+    return function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        if (c < 128) {
+          bytes.push(c);
+        } else {
+          var b = unicodeMap[s.charAt(i)];
+          if (typeof b == 'number') {
+            if ( (b & 0xff) == b) {
+              // 1byte
+              bytes.push(b);
+            } else {
+              // 2bytes
+              bytes.push(b >>> 8);
+              bytes.push(b & 0xff);
+            }
+          } else {
+            bytes.push(unknownChar);
+          }
+        }
+      }
+      return bytes;
+    };
+  };
+
+  //---------------------------------------------------------------------
+  // QRMode
+  //---------------------------------------------------------------------
+
+  var QRMode = {
+    MODE_NUMBER :    1 << 0,
+    MODE_ALPHA_NUM : 1 << 1,
+    MODE_8BIT_BYTE : 1 << 2,
+    MODE_KANJI :     1 << 3
+  };
+
+  //---------------------------------------------------------------------
+  // QRErrorCorrectionLevel
+  //---------------------------------------------------------------------
+
+  var QRErrorCorrectionLevel = {
+    L : 1,
+    M : 0,
+    Q : 3,
+    H : 2
+  };
+
+  //---------------------------------------------------------------------
+  // QRMaskPattern
+  //---------------------------------------------------------------------
+
+  var QRMaskPattern = {
+    PATTERN000 : 0,
+    PATTERN001 : 1,
+    PATTERN010 : 2,
+    PATTERN011 : 3,
+    PATTERN100 : 4,
+    PATTERN101 : 5,
+    PATTERN110 : 6,
+    PATTERN111 : 7
+  };
+
+  //---------------------------------------------------------------------
+  // QRUtil
+  //---------------------------------------------------------------------
+
+  var QRUtil = function() {
+
+    var PATTERN_POSITION_TABLE = [
+      [],
+      [6, 18],
+      [6, 22],
+      [6, 26],
+      [6, 30],
+      [6, 34],
+      [6, 22, 38],
+      [6, 24, 42],
+      [6, 26, 46],
+      [6, 28, 50],
+      [6, 30, 54],
+      [6, 32, 58],
+      [6, 34, 62],
+      [6, 26, 46, 66],
+      [6, 26, 48, 70],
+      [6, 26, 50, 74],
+      [6, 30, 54, 78],
+      [6, 30, 56, 82],
+      [6, 30, 58, 86],
+      [6, 34, 62, 90],
+      [6, 28, 50, 72, 94],
+      [6, 26, 50, 74, 98],
+      [6, 30, 54, 78, 102],
+      [6, 28, 54, 80, 106],
+      [6, 32, 58, 84, 110],
+      [6, 30, 58, 86, 114],
+      [6, 34, 62, 90, 118],
+      [6, 26, 50, 74, 98, 122],
+      [6, 30, 54, 78, 102, 126],
+      [6, 26, 52, 78, 104, 130],
+      [6, 30, 56, 82, 108, 134],
+      [6, 34, 60, 86, 112, 138],
+      [6, 30, 58, 86, 114, 142],
+      [6, 34, 62, 90, 118, 146],
+      [6, 30, 54, 78, 102, 126, 150],
+      [6, 24, 50, 76, 102, 128, 154],
+      [6, 28, 54, 80, 106, 132, 158],
+      [6, 32, 58, 84, 110, 136, 162],
+      [6, 26, 54, 82, 110, 138, 166],
+      [6, 30, 58, 86, 114, 142, 170]
+    ];
+    var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+    var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+    var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+
+    var _this = {};
+
+    var getBCHDigit = function(data) {
+      var digit = 0;
+      while (data != 0) {
+        digit += 1;
+        data >>>= 1;
+      }
+      return digit;
+    };
+
+    _this.getBCHTypeInfo = function(data) {
+      var d = data << 10;
+      while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+        d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+      }
+      return ( (data << 10) | d) ^ G15_MASK;
+    };
+
+    _this.getBCHTypeNumber = function(data) {
+      var d = data << 12;
+      while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+        d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+      }
+      return (data << 12) | d;
+    };
+
+    _this.getPatternPosition = function(typeNumber) {
+      return PATTERN_POSITION_TABLE[typeNumber - 1];
+    };
+
+    _this.getMaskFunction = function(maskPattern) {
+
+      switch (maskPattern) {
+
+      case QRMaskPattern.PATTERN000 :
+        return function(i, j) { return (i + j) % 2 == 0; };
+      case QRMaskPattern.PATTERN001 :
+        return function(i, j) { return i % 2 == 0; };
+      case QRMaskPattern.PATTERN010 :
+        return function(i, j) { return j % 3 == 0; };
+      case QRMaskPattern.PATTERN011 :
+        return function(i, j) { return (i + j) % 3 == 0; };
+      case QRMaskPattern.PATTERN100 :
+        return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+      case QRMaskPattern.PATTERN101 :
+        return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+      case QRMaskPattern.PATTERN110 :
+        return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+      case QRMaskPattern.PATTERN111 :
+        return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+
+      default :
+        throw 'bad maskPattern:' + maskPattern;
+      }
+    };
+
+    _this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+      var a = qrPolynomial([1], 0);
+      for (var i = 0; i < errorCorrectLength; i += 1) {
+        a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+      }
+      return a;
+    };
+
+    _this.getLengthInBits = function(mode, type) {
+
+      if (1 <= type && type < 10) {
+
+        // 1 - 9
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 10;
+        case QRMode.MODE_ALPHA_NUM : return 9;
+        case QRMode.MODE_8BIT_BYTE : return 8;
+        case QRMode.MODE_KANJI     : return 8;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 27) {
+
+        // 10 - 26
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 12;
+        case QRMode.MODE_ALPHA_NUM : return 11;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 10;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 41) {
+
+        // 27 - 40
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 14;
+        case QRMode.MODE_ALPHA_NUM : return 13;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 12;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else {
+        throw 'type:' + type;
+      }
+    };
+
+    _this.getLostPoint = function(qrcode) {
+
+      var moduleCount = qrcode.getModuleCount();
+
+      var lostPoint = 0;
+
+      // LEVEL1
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount; col += 1) {
+
+          var sameCount = 0;
+          var dark = qrcode.isDark(row, col);
+
+          for (var r = -1; r <= 1; r += 1) {
+
+            if (row + r < 0 || moduleCount <= row + r) {
+              continue;
+            }
+
+            for (var c = -1; c <= 1; c += 1) {
+
+              if (col + c < 0 || moduleCount <= col + c) {
+                continue;
+              }
+
+              if (r == 0 && c == 0) {
+                continue;
+              }
+
+              if (dark == qrcode.isDark(row + r, col + c) ) {
+                sameCount += 1;
+              }
+            }
+          }
+
+          if (sameCount > 5) {
+            lostPoint += (3 + sameCount - 5);
+          }
+        }
+      };
+
+      // LEVEL2
+
+      for (var row = 0; row < moduleCount - 1; row += 1) {
+        for (var col = 0; col < moduleCount - 1; col += 1) {
+          var count = 0;
+          if (qrcode.isDark(row, col) ) count += 1;
+          if (qrcode.isDark(row + 1, col) ) count += 1;
+          if (qrcode.isDark(row, col + 1) ) count += 1;
+          if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+          if (count == 0 || count == 4) {
+            lostPoint += 3;
+          }
+        }
+      }
+
+      // LEVEL3
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount - 6; col += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row, col + 1)
+              &&  qrcode.isDark(row, col + 2)
+              &&  qrcode.isDark(row, col + 3)
+              &&  qrcode.isDark(row, col + 4)
+              && !qrcode.isDark(row, col + 5)
+              &&  qrcode.isDark(row, col + 6) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount - 6; row += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row + 1, col)
+              &&  qrcode.isDark(row + 2, col)
+              &&  qrcode.isDark(row + 3, col)
+              &&  qrcode.isDark(row + 4, col)
+              && !qrcode.isDark(row + 5, col)
+              &&  qrcode.isDark(row + 6, col) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      // LEVEL4
+
+      var darkCount = 0;
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount; row += 1) {
+          if (qrcode.isDark(row, col) ) {
+            darkCount += 1;
+          }
+        }
+      }
+
+      var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+      lostPoint += ratio * 10;
+
+      return lostPoint;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // QRMath
+  //---------------------------------------------------------------------
+
+  var QRMath = function() {
+
+    var EXP_TABLE = new Array(256);
+    var LOG_TABLE = new Array(256);
+
+    // initialize tables
+    for (var i = 0; i < 8; i += 1) {
+      EXP_TABLE[i] = 1 << i;
+    }
+    for (var i = 8; i < 256; i += 1) {
+      EXP_TABLE[i] = EXP_TABLE[i - 4]
+        ^ EXP_TABLE[i - 5]
+        ^ EXP_TABLE[i - 6]
+        ^ EXP_TABLE[i - 8];
+    }
+    for (var i = 0; i < 255; i += 1) {
+      LOG_TABLE[EXP_TABLE[i] ] = i;
+    }
+
+    var _this = {};
+
+    _this.glog = function(n) {
+
+      if (n < 1) {
+        throw 'glog(' + n + ')';
+      }
+
+      return LOG_TABLE[n];
+    };
+
+    _this.gexp = function(n) {
+
+      while (n < 0) {
+        n += 255;
+      }
+
+      while (n >= 256) {
+        n -= 255;
+      }
+
+      return EXP_TABLE[n];
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrPolynomial
+  //---------------------------------------------------------------------
+
+  function qrPolynomial(num, shift) {
+
+    if (typeof num.length == 'undefined') {
+      throw num.length + '/' + shift;
+    }
+
+    var _num = function() {
+      var offset = 0;
+      while (offset < num.length && num[offset] == 0) {
+        offset += 1;
+      }
+      var _num = new Array(num.length - offset + shift);
+      for (var i = 0; i < num.length - offset; i += 1) {
+        _num[i] = num[i + offset];
+      }
+      return _num;
+    }();
+
+    var _this = {};
+
+    _this.getAt = function(index) {
+      return _num[index];
+    };
+
+    _this.getLength = function() {
+      return _num.length;
+    };
+
+    _this.multiply = function(e) {
+
+      var num = new Array(_this.getLength() + e.getLength() - 1);
+
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        for (var j = 0; j < e.getLength(); j += 1) {
+          num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+        }
+      }
+
+      return qrPolynomial(num, 0);
+    };
+
+    _this.mod = function(e) {
+
+      if (_this.getLength() - e.getLength() < 0) {
+        return _this;
+      }
+
+      var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+
+      var num = new Array(_this.getLength() );
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        num[i] = _this.getAt(i);
+      }
+
+      for (var i = 0; i < e.getLength(); i += 1) {
+        num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+      }
+
+      // recursive call
+      return qrPolynomial(num, 0).mod(e);
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // QRRSBlock
+  //---------------------------------------------------------------------
+
+  var QRRSBlock = function() {
+
+    var RS_BLOCK_TABLE = [
+
+      // L
+      // M
+      // Q
+      // H
+
+      // 1
+      [1, 26, 19],
+      [1, 26, 16],
+      [1, 26, 13],
+      [1, 26, 9],
+
+      // 2
+      [1, 44, 34],
+      [1, 44, 28],
+      [1, 44, 22],
+      [1, 44, 16],
+
+      // 3
+      [1, 70, 55],
+      [1, 70, 44],
+      [2, 35, 17],
+      [2, 35, 13],
+
+      // 4
+      [1, 100, 80],
+      [2, 50, 32],
+      [2, 50, 24],
+      [4, 25, 9],
+
+      // 5
+      [1, 134, 108],
+      [2, 67, 43],
+      [2, 33, 15, 2, 34, 16],
+      [2, 33, 11, 2, 34, 12],
+
+      // 6
+      [2, 86, 68],
+      [4, 43, 27],
+      [4, 43, 19],
+      [4, 43, 15],
+
+      // 7
+      [2, 98, 78],
+      [4, 49, 31],
+      [2, 32, 14, 4, 33, 15],
+      [4, 39, 13, 1, 40, 14],
+
+      // 8
+      [2, 121, 97],
+      [2, 60, 38, 2, 61, 39],
+      [4, 40, 18, 2, 41, 19],
+      [4, 40, 14, 2, 41, 15],
+
+      // 9
+      [2, 146, 116],
+      [3, 58, 36, 2, 59, 37],
+      [4, 36, 16, 4, 37, 17],
+      [4, 36, 12, 4, 37, 13],
+
+      // 10
+      [2, 86, 68, 2, 87, 69],
+      [4, 69, 43, 1, 70, 44],
+      [6, 43, 19, 2, 44, 20],
+      [6, 43, 15, 2, 44, 16],
+
+      // 11
+      [4, 101, 81],
+      [1, 80, 50, 4, 81, 51],
+      [4, 50, 22, 4, 51, 23],
+      [3, 36, 12, 8, 37, 13],
+
+      // 12
+      [2, 116, 92, 2, 117, 93],
+      [6, 58, 36, 2, 59, 37],
+      [4, 46, 20, 6, 47, 21],
+      [7, 42, 14, 4, 43, 15],
+
+      // 13
+      [4, 133, 107],
+      [8, 59, 37, 1, 60, 38],
+      [8, 44, 20, 4, 45, 21],
+      [12, 33, 11, 4, 34, 12],
+
+      // 14
+      [3, 145, 115, 1, 146, 116],
+      [4, 64, 40, 5, 65, 41],
+      [11, 36, 16, 5, 37, 17],
+      [11, 36, 12, 5, 37, 13],
+
+      // 15
+      [5, 109, 87, 1, 110, 88],
+      [5, 65, 41, 5, 66, 42],
+      [5, 54, 24, 7, 55, 25],
+      [11, 36, 12, 7, 37, 13],
+
+      // 16
+      [5, 122, 98, 1, 123, 99],
+      [7, 73, 45, 3, 74, 46],
+      [15, 43, 19, 2, 44, 20],
+      [3, 45, 15, 13, 46, 16],
+
+      // 17
+      [1, 135, 107, 5, 136, 108],
+      [10, 74, 46, 1, 75, 47],
+      [1, 50, 22, 15, 51, 23],
+      [2, 42, 14, 17, 43, 15],
+
+      // 18
+      [5, 150, 120, 1, 151, 121],
+      [9, 69, 43, 4, 70, 44],
+      [17, 50, 22, 1, 51, 23],
+      [2, 42, 14, 19, 43, 15],
+
+      // 19
+      [3, 141, 113, 4, 142, 114],
+      [3, 70, 44, 11, 71, 45],
+      [17, 47, 21, 4, 48, 22],
+      [9, 39, 13, 16, 40, 14],
+
+      // 20
+      [3, 135, 107, 5, 136, 108],
+      [3, 67, 41, 13, 68, 42],
+      [15, 54, 24, 5, 55, 25],
+      [15, 43, 15, 10, 44, 16],
+
+      // 21
+      [4, 144, 116, 4, 145, 117],
+      [17, 68, 42],
+      [17, 50, 22, 6, 51, 23],
+      [19, 46, 16, 6, 47, 17],
+
+      // 22
+      [2, 139, 111, 7, 140, 112],
+      [17, 74, 46],
+      [7, 54, 24, 16, 55, 25],
+      [34, 37, 13],
+
+      // 23
+      [4, 151, 121, 5, 152, 122],
+      [4, 75, 47, 14, 76, 48],
+      [11, 54, 24, 14, 55, 25],
+      [16, 45, 15, 14, 46, 16],
+
+      // 24
+      [6, 147, 117, 4, 148, 118],
+      [6, 73, 45, 14, 74, 46],
+      [11, 54, 24, 16, 55, 25],
+      [30, 46, 16, 2, 47, 17],
+
+      // 25
+      [8, 132, 106, 4, 133, 107],
+      [8, 75, 47, 13, 76, 48],
+      [7, 54, 24, 22, 55, 25],
+      [22, 45, 15, 13, 46, 16],
+
+      // 26
+      [10, 142, 114, 2, 143, 115],
+      [19, 74, 46, 4, 75, 47],
+      [28, 50, 22, 6, 51, 23],
+      [33, 46, 16, 4, 47, 17],
+
+      // 27
+      [8, 152, 122, 4, 153, 123],
+      [22, 73, 45, 3, 74, 46],
+      [8, 53, 23, 26, 54, 24],
+      [12, 45, 15, 28, 46, 16],
+
+      // 28
+      [3, 147, 117, 10, 148, 118],
+      [3, 73, 45, 23, 74, 46],
+      [4, 54, 24, 31, 55, 25],
+      [11, 45, 15, 31, 46, 16],
+
+      // 29
+      [7, 146, 116, 7, 147, 117],
+      [21, 73, 45, 7, 74, 46],
+      [1, 53, 23, 37, 54, 24],
+      [19, 45, 15, 26, 46, 16],
+
+      // 30
+      [5, 145, 115, 10, 146, 116],
+      [19, 75, 47, 10, 76, 48],
+      [15, 54, 24, 25, 55, 25],
+      [23, 45, 15, 25, 46, 16],
+
+      // 31
+      [13, 145, 115, 3, 146, 116],
+      [2, 74, 46, 29, 75, 47],
+      [42, 54, 24, 1, 55, 25],
+      [23, 45, 15, 28, 46, 16],
+
+      // 32
+      [17, 145, 115],
+      [10, 74, 46, 23, 75, 47],
+      [10, 54, 24, 35, 55, 25],
+      [19, 45, 15, 35, 46, 16],
+
+      // 33
+      [17, 145, 115, 1, 146, 116],
+      [14, 74, 46, 21, 75, 47],
+      [29, 54, 24, 19, 55, 25],
+      [11, 45, 15, 46, 46, 16],
+
+      // 34
+      [13, 145, 115, 6, 146, 116],
+      [14, 74, 46, 23, 75, 47],
+      [44, 54, 24, 7, 55, 25],
+      [59, 46, 16, 1, 47, 17],
+
+      // 35
+      [12, 151, 121, 7, 152, 122],
+      [12, 75, 47, 26, 76, 48],
+      [39, 54, 24, 14, 55, 25],
+      [22, 45, 15, 41, 46, 16],
+
+      // 36
+      [6, 151, 121, 14, 152, 122],
+      [6, 75, 47, 34, 76, 48],
+      [46, 54, 24, 10, 55, 25],
+      [2, 45, 15, 64, 46, 16],
+
+      // 37
+      [17, 152, 122, 4, 153, 123],
+      [29, 74, 46, 14, 75, 47],
+      [49, 54, 24, 10, 55, 25],
+      [24, 45, 15, 46, 46, 16],
+
+      // 38
+      [4, 152, 122, 18, 153, 123],
+      [13, 74, 46, 32, 75, 47],
+      [48, 54, 24, 14, 55, 25],
+      [42, 45, 15, 32, 46, 16],
+
+      // 39
+      [20, 147, 117, 4, 148, 118],
+      [40, 75, 47, 7, 76, 48],
+      [43, 54, 24, 22, 55, 25],
+      [10, 45, 15, 67, 46, 16],
+
+      // 40
+      [19, 148, 118, 6, 149, 119],
+      [18, 75, 47, 31, 76, 48],
+      [34, 54, 24, 34, 55, 25],
+      [20, 45, 15, 61, 46, 16]
+    ];
+
+    var qrRSBlock = function(totalCount, dataCount) {
+      var _this = {};
+      _this.totalCount = totalCount;
+      _this.dataCount = dataCount;
+      return _this;
+    };
+
+    var _this = {};
+
+    var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+
+      switch(errorCorrectionLevel) {
+      case QRErrorCorrectionLevel.L :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+      case QRErrorCorrectionLevel.M :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+      case QRErrorCorrectionLevel.Q :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+      case QRErrorCorrectionLevel.H :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+      default :
+        return undefined;
+      }
+    };
+
+    _this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+
+      var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+
+      if (typeof rsBlock == 'undefined') {
+        throw 'bad rs block @ typeNumber:' + typeNumber +
+            '/errorCorrectionLevel:' + errorCorrectionLevel;
+      }
+
+      var length = rsBlock.length / 3;
+
+      var list = [];
+
+      for (var i = 0; i < length; i += 1) {
+
+        var count = rsBlock[i * 3 + 0];
+        var totalCount = rsBlock[i * 3 + 1];
+        var dataCount = rsBlock[i * 3 + 2];
+
+        for (var j = 0; j < count; j += 1) {
+          list.push(qrRSBlock(totalCount, dataCount) );
+        }
+      }
+
+      return list;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrBitBuffer
+  //---------------------------------------------------------------------
+
+  var qrBitBuffer = function() {
+
+    var _buffer = [];
+    var _length = 0;
+
+    var _this = {};
+
+    _this.getBuffer = function() {
+      return _buffer;
+    };
+
+    _this.getAt = function(index) {
+      var bufIndex = Math.floor(index / 8);
+      return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+    };
+
+    _this.put = function(num, length) {
+      for (var i = 0; i < length; i += 1) {
+        _this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+      }
+    };
+
+    _this.getLengthInBits = function() {
+      return _length;
+    };
+
+    _this.putBit = function(bit) {
+
+      var bufIndex = Math.floor(_length / 8);
+      if (_buffer.length <= bufIndex) {
+        _buffer.push(0);
+      }
+
+      if (bit) {
+        _buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+      }
+
+      _length += 1;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrNumber
+  //---------------------------------------------------------------------
+
+  var qrNumber = function(data) {
+
+    var _mode = QRMode.MODE_NUMBER;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _data;
+
+      var i = 0;
+
+      while (i + 2 < data.length) {
+        buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+        i += 3;
+      }
+
+      if (i < data.length) {
+        if (data.length - i == 1) {
+          buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+        } else if (data.length - i == 2) {
+          buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+        }
+      }
+    };
+
+    var strToNum = function(s) {
+      var num = 0;
+      for (var i = 0; i < s.length; i += 1) {
+        num = num * 10 + chatToNum(s.charAt(i) );
+      }
+      return num;
+    };
+
+    var chatToNum = function(c) {
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      }
+      throw 'illegal char :' + c;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrAlphaNum
+  //---------------------------------------------------------------------
+
+  var qrAlphaNum = function(data) {
+
+    var _mode = QRMode.MODE_ALPHA_NUM;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var s = _data;
+
+      var i = 0;
+
+      while (i + 1 < s.length) {
+        buffer.put(
+          getCode(s.charAt(i) ) * 45 +
+          getCode(s.charAt(i + 1) ), 11);
+        i += 2;
+      }
+
+      if (i < s.length) {
+        buffer.put(getCode(s.charAt(i) ), 6);
+      }
+    };
+
+    var getCode = function(c) {
+
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      } else if ('A' <= c && c <= 'Z') {
+        return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+      } else {
+        switch (c) {
+        case ' ' : return 36;
+        case '$' : return 37;
+        case '%' : return 38;
+        case '*' : return 39;
+        case '+' : return 40;
+        case '-' : return 41;
+        case '.' : return 42;
+        case '/' : return 43;
+        case ':' : return 44;
+        default :
+          throw 'illegal char :' + c;
+        }
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qr8BitByte
+  //---------------------------------------------------------------------
+
+  var qr8BitByte = function(data) {
+
+    var _mode = QRMode.MODE_8BIT_BYTE;
+    var _data = data;
+    var _bytes = qrcode.stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _bytes.length;
+    };
+
+    _this.write = function(buffer) {
+      for (var i = 0; i < _bytes.length; i += 1) {
+        buffer.put(_bytes[i], 8);
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrKanji
+  //---------------------------------------------------------------------
+
+  var qrKanji = function(data) {
+
+    var _mode = QRMode.MODE_KANJI;
+    var _data = data;
+
+    var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+    if (!stringToBytes) {
+      throw 'sjis not supported.';
+    }
+    !function(c, code) {
+      // self test for sjis support.
+      var test = stringToBytes(c);
+      if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+        throw 'sjis not supported.';
+      }
+    }('\u53cb', 0x9746);
+
+    var _bytes = stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return ~~(_bytes.length / 2);
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _bytes;
+
+      var i = 0;
+
+      while (i + 1 < data.length) {
+
+        var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+
+        if (0x8140 <= c && c <= 0x9FFC) {
+          c -= 0x8140;
+        } else if (0xE040 <= c && c <= 0xEBBF) {
+          c -= 0xC140;
+        } else {
+          throw 'illegal char at ' + (i + 1) + '/' + c;
+        }
+
+        c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+
+        buffer.put(c, 13);
+
+        i += 2;
+      }
+
+      if (i < data.length) {
+        throw 'illegal char at ' + (i + 1);
+      }
+    };
+
+    return _this;
+  };
+
+  //=====================================================================
+  // GIF Support etc.
+  //
+
+  //---------------------------------------------------------------------
+  // byteArrayOutputStream
+  //---------------------------------------------------------------------
+
+  var byteArrayOutputStream = function() {
+
+    var _bytes = [];
+
+    var _this = {};
+
+    _this.writeByte = function(b) {
+      _bytes.push(b & 0xff);
+    };
+
+    _this.writeShort = function(i) {
+      _this.writeByte(i);
+      _this.writeByte(i >>> 8);
+    };
+
+    _this.writeBytes = function(b, off, len) {
+      off = off || 0;
+      len = len || b.length;
+      for (var i = 0; i < len; i += 1) {
+        _this.writeByte(b[i + off]);
+      }
+    };
+
+    _this.writeString = function(s) {
+      for (var i = 0; i < s.length; i += 1) {
+        _this.writeByte(s.charCodeAt(i) );
+      }
+    };
+
+    _this.toByteArray = function() {
+      return _bytes;
+    };
+
+    _this.toString = function() {
+      var s = '';
+      s += '[';
+      for (var i = 0; i < _bytes.length; i += 1) {
+        if (i > 0) {
+          s += ',';
+        }
+        s += _bytes[i];
+      }
+      s += ']';
+      return s;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64EncodeOutputStream
+  //---------------------------------------------------------------------
+
+  var base64EncodeOutputStream = function() {
+
+    var _buffer = 0;
+    var _buflen = 0;
+    var _length = 0;
+    var _base64 = '';
+
+    var _this = {};
+
+    var writeEncoded = function(b) {
+      _base64 += String.fromCharCode(encode(b & 0x3f) );
+    };
+
+    var encode = function(n) {
+      if (n < 0) {
+        // error.
+      } else if (n < 26) {
+        return 0x41 + n;
+      } else if (n < 52) {
+        return 0x61 + (n - 26);
+      } else if (n < 62) {
+        return 0x30 + (n - 52);
+      } else if (n == 62) {
+        return 0x2b;
+      } else if (n == 63) {
+        return 0x2f;
+      }
+      throw 'n:' + n;
+    };
+
+    _this.writeByte = function(n) {
+
+      _buffer = (_buffer << 8) | (n & 0xff);
+      _buflen += 8;
+      _length += 1;
+
+      while (_buflen >= 6) {
+        writeEncoded(_buffer >>> (_buflen - 6) );
+        _buflen -= 6;
+      }
+    };
+
+    _this.flush = function() {
+
+      if (_buflen > 0) {
+        writeEncoded(_buffer << (6 - _buflen) );
+        _buffer = 0;
+        _buflen = 0;
+      }
+
+      if (_length % 3 != 0) {
+        // padding
+        var padlen = 3 - _length % 3;
+        for (var i = 0; i < padlen; i += 1) {
+          _base64 += '=';
+        }
+      }
+    };
+
+    _this.toString = function() {
+      return _base64;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64DecodeInputStream
+  //---------------------------------------------------------------------
+
+  var base64DecodeInputStream = function(str) {
+
+    var _str = str;
+    var _pos = 0;
+    var _buffer = 0;
+    var _buflen = 0;
+
+    var _this = {};
+
+    _this.read = function() {
+
+      while (_buflen < 8) {
+
+        if (_pos >= _str.length) {
+          if (_buflen == 0) {
+            return -1;
+          }
+          throw 'unexpected end of file./' + _buflen;
+        }
+
+        var c = _str.charAt(_pos);
+        _pos += 1;
+
+        if (c == '=') {
+          _buflen = 0;
+          return -1;
+        } else if (c.match(/^\s$/) ) {
+          // ignore if whitespace.
+          continue;
+        }
+
+        _buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+        _buflen += 6;
+      }
+
+      var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+      _buflen -= 8;
+      return n;
+    };
+
+    var decode = function(c) {
+      if (0x41 <= c && c <= 0x5a) {
+        return c - 0x41;
+      } else if (0x61 <= c && c <= 0x7a) {
+        return c - 0x61 + 26;
+      } else if (0x30 <= c && c <= 0x39) {
+        return c - 0x30 + 52;
+      } else if (c == 0x2b) {
+        return 62;
+      } else if (c == 0x2f) {
+        return 63;
+      } else {
+        throw 'c:' + c;
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // gifImage (B/W)
+  //---------------------------------------------------------------------
+
+  var gifImage = function(width, height) {
+
+    var _width = width;
+    var _height = height;
+    var _data = new Array(width * height);
+
+    var _this = {};
+
+    _this.setPixel = function(x, y, pixel) {
+      _data[y * _width + x] = pixel;
+    };
+
+    _this.write = function(out) {
+
+      //---------------------------------
+      // GIF Signature
+
+      out.writeString('GIF87a');
+
+      //---------------------------------
+      // Screen Descriptor
+
+      out.writeShort(_width);
+      out.writeShort(_height);
+
+      out.writeByte(0x80); // 2bit
+      out.writeByte(0);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Global Color Map
+
+      // black
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+
+      // white
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+
+      //---------------------------------
+      // Image Descriptor
+
+      out.writeString(',');
+      out.writeShort(0);
+      out.writeShort(0);
+      out.writeShort(_width);
+      out.writeShort(_height);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Local Color Map
+
+      //---------------------------------
+      // Raster Data
+
+      var lzwMinCodeSize = 2;
+      var raster = getLZWRaster(lzwMinCodeSize);
+
+      out.writeByte(lzwMinCodeSize);
+
+      var offset = 0;
+
+      while (raster.length - offset > 255) {
+        out.writeByte(255);
+        out.writeBytes(raster, offset, 255);
+        offset += 255;
+      }
+
+      out.writeByte(raster.length - offset);
+      out.writeBytes(raster, offset, raster.length - offset);
+      out.writeByte(0x00);
+
+      //---------------------------------
+      // GIF Terminator
+      out.writeString(';');
+    };
+
+    var bitOutputStream = function(out) {
+
+      var _out = out;
+      var _bitLength = 0;
+      var _bitBuffer = 0;
+
+      var _this = {};
+
+      _this.write = function(data, length) {
+
+        if ( (data >>> length) != 0) {
+          throw 'length over';
+        }
+
+        while (_bitLength + length >= 8) {
+          _out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+          length -= (8 - _bitLength);
+          data >>>= (8 - _bitLength);
+          _bitBuffer = 0;
+          _bitLength = 0;
+        }
+
+        _bitBuffer = (data << _bitLength) | _bitBuffer;
+        _bitLength = _bitLength + length;
+      };
+
+      _this.flush = function() {
+        if (_bitLength > 0) {
+          _out.writeByte(_bitBuffer);
+        }
+      };
+
+      return _this;
+    };
+
+    var getLZWRaster = function(lzwMinCodeSize) {
+
+      var clearCode = 1 << lzwMinCodeSize;
+      var endCode = (1 << lzwMinCodeSize) + 1;
+      var bitLength = lzwMinCodeSize + 1;
+
+      // Setup LZWTable
+      var table = lzwTable();
+
+      for (var i = 0; i < clearCode; i += 1) {
+        table.add(String.fromCharCode(i) );
+      }
+      table.add(String.fromCharCode(clearCode) );
+      table.add(String.fromCharCode(endCode) );
+
+      var byteOut = byteArrayOutputStream();
+      var bitOut = bitOutputStream(byteOut);
+
+      // clear code
+      bitOut.write(clearCode, bitLength);
+
+      var dataIndex = 0;
+
+      var s = String.fromCharCode(_data[dataIndex]);
+      dataIndex += 1;
+
+      while (dataIndex < _data.length) {
+
+        var c = String.fromCharCode(_data[dataIndex]);
+        dataIndex += 1;
+
+        if (table.contains(s + c) ) {
+
+          s = s + c;
+
+        } else {
+
+          bitOut.write(table.indexOf(s), bitLength);
+
+          if (table.size() < 0xfff) {
+
+            if (table.size() == (1 << bitLength) ) {
+              bitLength += 1;
+            }
+
+            table.add(s + c);
+          }
+
+          s = c;
+        }
+      }
+
+      bitOut.write(table.indexOf(s), bitLength);
+
+      // end code
+      bitOut.write(endCode, bitLength);
+
+      bitOut.flush();
+
+      return byteOut.toByteArray();
+    };
+
+    var lzwTable = function() {
+
+      var _map = {};
+      var _size = 0;
+
+      var _this = {};
+
+      _this.add = function(key) {
+        if (_this.contains(key) ) {
+          throw 'dup key:' + key;
+        }
+        _map[key] = _size;
+        _size += 1;
+      };
+
+      _this.size = function() {
+        return _size;
+      };
+
+      _this.indexOf = function(key) {
+        return _map[key];
+      };
+
+      _this.contains = function(key) {
+        return typeof _map[key] != 'undefined';
+      };
+
+      return _this;
+    };
+
+    return _this;
+  };
+
+  var createDataURL = function(width, height, getPixel) {
+    var gif = gifImage(width, height);
+    for (var y = 0; y < height; y += 1) {
+      for (var x = 0; x < width; x += 1) {
+        gif.setPixel(x, y, getPixel(x, y) );
+      }
+    }
+
+    var b = byteArrayOutputStream();
+    gif.write(b);
+
+    var base64 = base64EncodeOutputStream();
+    var bytes = b.toByteArray();
+    for (var i = 0; i < bytes.length; i += 1) {
+      base64.writeByte(bytes[i]);
+    }
+    base64.flush();
+
+    return 'data:image/gif;base64,' + base64;
+  };
+
+  //---------------------------------------------------------------------
+  // returns qrcode function.
+
+  return qrcode;
+}();
+
+// multibyte support
+!function() {
+
+  qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+    // http://stackoverflow.com/questions/18729405/how-to-convert-utf8-string-to-byte-array
+    function toUTF8Array(str) {
+      var utf8 = [];
+      for (var i=0; i < str.length; i++) {
+        var charcode = str.charCodeAt(i);
+        if (charcode < 0x80) utf8.push(charcode);
+        else if (charcode < 0x800) {
+          utf8.push(0xc0 | (charcode >> 6),
+              0x80 | (charcode & 0x3f));
+        }
+        else if (charcode < 0xd800 || charcode >= 0xe000) {
+          utf8.push(0xe0 | (charcode >> 12),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+        // surrogate pair
+        else {
+          i++;
+          // UTF-16 encodes 0x10000-0x10FFFF by
+          // subtracting 0x10000 and splitting the
+          // 20 bits of 0x0-0xFFFFF into two halves
+          charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+            | (str.charCodeAt(i) & 0x3ff));
+          utf8.push(0xf0 | (charcode >>18),
+              0x80 | ((charcode>>12) & 0x3f),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+      }
+      return utf8;
+    }
+    return toUTF8Array(s);
+  };
+
+}();
+
+(function (factory) {
+  if (typeof define === 'function' && define.amd) {
+      define([], factory);
+  } else if (typeof exports === 'object') {
+      module.exports = factory();
+  }
+}(function () {
+    return qrcode;
+}));
+</script><script>
+(function(){var d=document;
+var menu=d.getElementById('menu');function om(){menu.classList.add('open');menu.setAttribute('aria-hidden','false');}function cm(){menu.classList.remove('open');menu.setAttribute('aria-hidden','true');}
+d.querySelector('[data-menu-open]').onclick=om;d.querySelector('[data-menu-close]').onclick=cm;menu.addEventListener('click',function(e){if(e.target===menu||e.target.closest('a'))cm();});d.addEventListener('keydown',function(e){if(e.key==='Escape')cm();});
+var rv=d.querySelectorAll('.rv');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -6% 0px',threshold:.02});rv.forEach(function(x){io.observe(x);});}else rv.forEach(function(x){x.classList.add('in');});
+var toast=d.getElementById('toast');function say(t){toast.textContent=t;toast.classList.add('show');clearTimeout(say._t);say._t=setTimeout(function(){toast.classList.remove('show');},2600);}
+function copy(t){function ok(){say('Скопировано');}function fb(){var a=d.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';d.body.appendChild(a);a.select();try{d.execCommand('copy');ok();}catch(e){say('Выделите текст и скопируйте');}a.remove();}if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fb);else fb();}
+d.addEventListener('click',function(e){var b;
+ if(b=e.target.closest('[data-copy]'))copy(d.getElementById(b.getAttribute('data-copy')).textContent);
+ else if(b=e.target.closest('[data-copytext]'))copy(b.getAttribute('data-copytext'));
+ else if(b=e.target.closest('[data-save]'))save(b);});
+/* на телефоне открываем меню «Сохранить изображение», на компьютере скачиваем */
+var cache={};d.querySelectorAll('[data-save]').forEach(function(b){b.addEventListener('pointerdown',function(){get(b);});});
+function get(b){var u=b.getAttribute('data-save');return cache[u]||(cache[u]=fetch(u).then(function(r){return r.blob();}).then(function(x){return new File([x],b.getAttribute('data-name'),{type:x.type});}));}
+function dl(b){var a=d.createElement('a');a.href=b.getAttribute('data-save');a.download=b.getAttribute('data-name');d.body.appendChild(a);a.click();a.remove();say('Фото сохраняется');}
+function save(b){var touch=matchMedia('(pointer:coarse)').matches;if(!touch||!navigator.canShare)return dl(b);get(b).then(function(f){if(!navigator.canShare({files:[f]}))return dl(b);navigator.share({files:[f]}).catch(function(e){if(e&&e.name!=='AbortError')dl(b);});},function(){dl(b);});}
+function rub(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')+'\u00a0₽';}function num(n){return rub(n).slice(0,-2);}
+var $=function(i){return d.getElementById(i);};
+function fz(){var n=+$('fr-n').value,p=+$('fr-p').value;$('fz-n').textContent=n;$('fz-p').textContent=rub(p);$('fz-o').textContent=rub(n*p);$('fz-t').textContent='На эти деньги можно было бы выкупить ещё '+n+' '+(n%10===1&&n%100!==11?'такую машину':'таких машин')+'.';}
+$('fr-n').oninput=$('fr-p').oninput=fz;fz();
+function cost(){var n=+$('c-r').value,L=[['Хостинг магазина',590],['Домен',35],['Мост для Telegram',1050],['WhatsApp, один номер',690],['Нейросеть, 4,40 ₽ × '+num(n),Math.round(n*4.4)],['Проверка машин, 10 отчётов',1330]],s=0;$('c-lines').innerHTML=L.map(function(x){s+=x[1];return '<div class="cl"><span>'+x[0]+'</span><b>'+rub(x[1])+'</b></div>';}).join('');$('c-n').textContent=num(n);$('c-total').textContent=rub(s);}
+$('c-r').oninput=cost;cost();
+var q=qrcode(0,'M');q.addData('https://m78-sites.github.io/lux-auto-demo/#m=BL-01');q.make();var n=q.getModuleCount(),p='';for(var y=0;y<n;y++)for(var x=0;x<n;x++)if(q.isDark(y,x))p+='M'+x+' '+y+'h1v1h-1z';$('qr-st').innerHTML='<svg viewBox="-1 -1 '+(n+2)+' '+(n+2)+'" shape-rendering="crispEdges" role="img" aria-label="QR-код наклейки"><path d="'+p+'" fill="#131417"/></svg>';
+})();
+</script></body></html>
